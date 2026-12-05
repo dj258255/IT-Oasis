@@ -72,23 +72,13 @@ content가 전체 토큰의 **99.6%**를 차지합니다. ngram 파서는 텍스
 
 **Stack Overflow, 하드웨어로 해결:**
 
-```
-SQL Server Cluster 1: Dell R720xd — 384GB RAM, 4TB PCIe SSD, 2x12 cores
-SQL Server Cluster 2: Dell R730xd — 768GB RAM, 6TB PCIe SSD, 2x8 cores
-```
-
-200M+ 요청/일을 SQL Server 2대로 처리합니다. Elastic과 Redis는 읽기 캐시 역할이지, 콘텐츠의 원천은 SQL Server입니다. 전체 DB에 stored procedure는 **1개뿐**이고, Dapper(Micro-ORM)로 직접 쿼리합니다.
+200M+ 요청/일을 SQL Server 2대로 처리합니다. Elastic과 Redis는 읽기 캐시로만 쓰고, 콘텐츠의 원천은 SQL Server입니다.
 
 **교훈:** 잘 튜닝된 RDBMS + 충분한 RAM + SSD면 콘텐츠를 DB 밖으로 뺄 필요가 없습니다.
 
 > 출처: [Stack Overflow Hardware 2016](https://nickcraver.com/blog/2016/03/29/stack-overflow-the-hardware-2016-edition/)
 
 **Notion, 샤딩으로 2,000억 블록 처리:**
-
-| 시점 | 물리 인스턴스 | 논리 샤드 | 총 블록 수 |
-|------|-------------|----------|-----------|
-| 2021 | 32대 | - | 수십억 |
-| 2023 | 96대 | 480개 | 2,000억+ |
 
 `workspace_id` 기준 샤딩으로 수백 TB급 텍스트 데이터를 PostgreSQL에서 처리합니다. Object Storage로 빼지 않습니다.
 
@@ -120,10 +110,8 @@ delta 압축: 첫 리비전=전문, 이후=차분만, 배치 gzip
 | 스토리지 유형 | $/GB/월 | 100GB 비용 |
 |--------------|---------|-----------|
 | **AWS RDS (gp3)** | $0.115 | $11.50 |
-| **AWS EBS (gp3)** | $0.08 | $8.00 |
 | **AWS S3 Standard** | $0.023 | $2.30 |
 | **Cloudflare R2** | $0.015 | $1.50 |
-| **S3 Glacier** | $0.004 | $0.40 |
 
 > 출처: [AWS RDS Pricing](https://aws.amazon.com/rds/pricing/), [Cloudflare R2 Pricing](https://developers.cloudflare.com/r2/pricing/)
 
@@ -142,15 +130,6 @@ RDS 스토리지는 S3 대비 **5배** 비쌉니다. 하지만 122GB 규모에�
 
 월 $11을 절감하려고 트랜잭션 일관성, JOIN, ORM 투명성을 포기하는 건 합리적이지 않습니다. **현업 커뮤니티 플랫폼(Discourse, WordPress, Stack Overflow) 중 콘텐츠를 Object Storage로 뺀 곳은 없습니다.**
 
-| 플랫폼 | 콘텐츠 저장 | Object Storage |
-|--------|------------|----------------|
-| Discourse | PostgreSQL 직접 | 안 함 |
-| XenForo | MySQL 직접 | 안 함 |
-| WordPress | MySQL 직접 | 안 함 |
-| Stack Overflow | SQL Server 직접 | 안 함 |
-
-> 출처: [Database Workload Read-Write Ratio — Benchant](https://benchant.com/blog/workload-read-write-ratio)
-
 ---
 
 ## 5. InnoDB 압축: ROW_FORMAT=COMPRESSED
@@ -163,7 +142,6 @@ RDS 스토리지는 S3 대비 **5배** 비쌉니다. 하지만 122GB 규모에�
 
 | | ROW_FORMAT=COMPRESSED (테이블 압축) | COMPRESSION= (페이지 압축) |
 |---|---|---|
-| 도입 | MySQL 5.1 InnoDB Plugin (MySQL 5.5+ 기본 내장) | MySQL 5.7.8+ |
 | 동작 | InnoDB 내부에서 zlib으로 작은 페이지 생성 | OS 파일시스템의 sparse file + hole punching |
 | 펀치 홀 필요 | **아니오** | **예** (OS + 하드웨어 지원 필수) |
 | 파일 복사 | 정상 동작 | `cp` 시 hole이 채워져 원본 크기로 복원됨 |
@@ -337,20 +315,6 @@ SET GLOBAL binlog_row_image = 'NOBLOB';
 
 **핵심은 압축이 아니라 "분리"입니다.** 검색은 검색엔진으로, 오래된 데이터는 아카이브로, 첨부파일은 Object Storage로 보냅니다.
 
-### CRUD 패턴별 최적 저장소
-
-데이터의 **읽기:쓰기 비율**이 저장소 선택의 핵심 기준입니다.
-
-| 워크로드 | 읽기:쓰기 | 최적 저장소 |
-|----------|:-:|---|
-| 로그/감사 | 1:100+ | S3/R2 + Parquet, 시계열 DB |
-| 블로그/CMS | 100:1+ | RDBMS 직접 저장 + CDN |
-| 위키/협업 | 10:1~50:1 | RDBMS + 리비전 테이블 |
-| 채팅/메시징 | 5:1~20:1 | ScyllaDB, Cassandra |
-| E-commerce 상품 | 1000:1+ | RDBMS + Redis/CDN 캐시 |
-
-> 출처: [Database Workload Read-Write Ratio — Benchant](https://benchant.com/blog/workload-read-write-ratio), [Data Store Choice Criteria — Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-considerations)
-
 ---
 
 ## 8. 종합 결론
@@ -406,8 +370,3 @@ FULLTEXT ngram 인덱스 100GB+             검색 인덱스를 외부로 분리
 **비용/클라우드:**
 - [AWS RDS Pricing](https://aws.amazon.com/rds/pricing/)
 - [Cloudflare R2 Pricing](https://developers.cloudflare.com/r2/pricing/)
-- [Oracle vs AWS Block Volumes — Marty Sweet](https://www.martysweet.co.uk/oracle-vs-aws-cloud-block-volumes/)
-
-**기타:**
-- [Database Workload Read-Write Ratio — Benchant](https://benchant.com/blog/workload-read-write-ratio)
-- [How Discord Stores Trillions of Messages](https://discord.com/blog/how-discord-stores-trillions-of-messages)
