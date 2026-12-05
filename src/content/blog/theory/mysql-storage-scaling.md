@@ -18,12 +18,7 @@ draft: false
 
 ## 1. 들어가며: 디스크가 꽉 찰 뻔한 이야기
 
-1,477만 건, 122GB의 위키 데이터를 MySQL에 넣고 검색 인덱스를 만들려고 했습니다.
-
-```
-로컬 디스크: 994GB 중 960GB 사용 (34GB 여유)
-MySQL data 볼륨: 122GB → 인덱스 생성 중 287.8GB (165GB 증가, 아직 진행 중)
-```
+1,477만 건, 122GB의 위키 데이터를 MySQL에 넣고 검색 인덱스를 만들려고 했습니다. 인덱스를 만드는 동안 MySQL 데이터 볼륨이 122GB에서 287.8GB까지 늘었고, 그때도 아직 끝나지 않은 상태였습니다.
 
 `CREATE FULLTEXT INDEX ft_title_content ON posts(title, content) WITH PARSER ngram;`을 실행한 결과:
 
