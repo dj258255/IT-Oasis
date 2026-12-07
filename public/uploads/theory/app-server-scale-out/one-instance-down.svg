@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" font-family="Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect width="1100" height="440" fill="#ffffff"/>
+  <text x="550" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">앱 하나를 15초 동안 죽이면 요청은 몇 건 실패할까?</text>
+
+  <line x1="550" y1="90" x2="550" y2="350" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- 칸 1 -->
+  <text x="275" y="118" text-anchor="middle" font-size="22" font-weight="600" fill="#57606a">1대 × 4코어</text>
+  <text x="275" y="205" text-anchor="middle" font-size="60" font-weight="800" fill="#1f2328">9,175건</text>
+  <text x="275" y="255" text-anchor="middle" font-size="21" font-weight="600" fill="#1f2328">17초 동안 모든 요청이 실패했습니다</text>
+  <text x="275" y="300" text-anchor="middle" font-size="19" fill="#57606a">하나뿐인 앱이 다시 뜰 때까지</text>
+  <text x="275" y="330" text-anchor="middle" font-size="19" fill="#57606a">받아 줄 곳이 없습니다</text>
+
+  <!-- 칸 2: 결론 칸 -->
+  <rect x="566" y="88" width="518" height="264" rx="10" fill="#eef6ff" stroke="#9cc7f5" stroke-width="1"/>
+  <text x="825" y="118" text-anchor="middle" font-size="22" font-weight="600" fill="#0b4f9c">4대 × 1코어</text>
+  <text x="825" y="205" text-anchor="middle" font-size="60" font-weight="800" fill="#0b4f9c">0건</text>
+  <text x="825" y="255" text-anchor="middle" font-size="21" font-weight="600" fill="#0b4f9c">남은 3대가 나눠 받았습니다</text>
+  <text x="825" y="300" text-anchor="middle" font-size="19" fill="#24527f">nginx가 죽은 앱을 목록에서 빼고</text>
+  <text x="825" y="330" text-anchor="middle" font-size="19" fill="#24527f">p95는 4~6ms 그대로였습니다</text>
+
+  <text x="550" y="400" text-anchor="middle" font-size="21" fill="#1f2328">초당 570건, 3회 중 2회차 기준입니다. 대수가 사 주는 것은 한 대가 빠질 때의 여유입니다</text>
+</svg>
