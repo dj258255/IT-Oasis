@@ -1,0 +1,24 @@
+# A(1대)와 B(4대) 모두 같은 nginx 를 지난다. 로드밸런서 한 홉의 비용을 양쪽에 똑같이 둔다.
+# UPSTREAMS 자리는 run.sh 가 server 줄로 채운다. proxy_next_upstream 은 기본값(error timeout)을 그대로 둔다:
+# 연결이 거절되면 다음 서버로 다시 보낸다(GET 이라 안전).
+worker_processes 1;
+# 연결 하나가 fd 를 둘(클라이언트 · 앱) 쓴다. 기본 1024 로는 VU 1,200 에서 accept 가 실패했다(2026-12-07 E3 첫 시도)
+worker_rlimit_nofile 65535;
+events { worker_connections 8192; }
+http {
+  access_log off;
+  upstream app {
+    __UPSTREAMS__
+    keepalive 256;
+  }
+  server {
+    listen 80;
+    location / {
+      proxy_pass http://app;
+      proxy_http_version 1.1;
+      proxy_set_header Connection "";
+      proxy_connect_timeout 1s;
+      proxy_read_timeout 60s;
+    }
+  }
+}

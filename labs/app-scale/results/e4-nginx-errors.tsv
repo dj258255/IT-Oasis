@@ -1,0 +1,19 @@
+run	count	error
+e4-A-2	8459	upstream timed out Operation timed out) while connecting to upstream
+e4-A-2	711	connect() failed Connection refused) while connecting to upstream
+e4-A-2	6	recv() failed Connection reset by peer) while reading response header from upstream
+e4-A-2	2	upstream prematurely closed connection while reading response header from upstream
+e4-A-3	8734	upstream timed out Operation timed out) while connecting to upstream
+e4-A-3	1048	connect() failed Connection refused) while connecting to upstream
+e4-A-3	6	recv() failed Connection reset by peer) while reading response header from upstream
+e4-A-3	2	upstream prematurely closed connection while reading response header from upstream
+e4-A-3	1	connect() failed Connection reset by peer) while connecting to upstream
+e4-B-1	15943	no live upstreams while connecting to upstream
+e4-B-1	3396	upstream timed out Operation timed out) while connecting to upstream
+e4-B-1	2	recv() failed Connection reset by peer) while reading response header from upstream
+e4-B-2	1	upstream timed out Operation timed out) while connecting to upstream
+e4-B-2	1	upstream prematurely closed connection while reading response header from upstream
+e4-B-2	1	recv() failed Connection reset by peer) while reading response header from upstream
+e4-B-3	1	upstream timed out Operation timed out) while connecting to upstream
+e4-B-3	1	upstream prematurely closed connection while reading response header from upstream
+e4-B-3	1	recv() failed Connection reset by peer) while reading response header from upstream

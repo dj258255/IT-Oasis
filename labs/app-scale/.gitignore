@@ -1,0 +1,10 @@
+# 요청별 원자료와 실행 부산물(크다). 초 단위 요약(*.persec.tsv)과 회차 요약(summary.tsv)만 남긴다
+results/*.csv
+results/*.err
+results/*.json
+results/*.out
+results/.nginx.conf
+results/old-*/
+app/build/
+app/.gradle/
+results/*.nginx.log

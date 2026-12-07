@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="1100" height="470" font-family="Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect width="1100" height="470" fill="#ffffff"/>
+  <text x="550" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328">같은 코어 4개를 4대로 나누면 얼마나 빨라질까?</text>
+
+  <line x1="366" y1="90" x2="366" y2="380" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="733" y1="90" x2="733" y2="380" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- 칸 1 -->
+  <text x="183" y="115" text-anchor="middle" font-size="22" font-weight="600" fill="#57606a">CPU만 쓰는 요청</text>
+  <text x="183" y="200" text-anchor="middle" font-size="56" font-weight="800" fill="#1f2328">1.0배</text>
+  <text x="183" y="250" text-anchor="middle" font-size="21" font-weight="600" fill="#1f2328">4대로 나눠도 그대로입니다</text>
+  <text x="183" y="300" text-anchor="middle" font-size="19" fill="#57606a">1대 초당 1,207건</text>
+  <text x="183" y="330" text-anchor="middle" font-size="19" fill="#57606a">4대 초당 1,204건</text>
+
+  <!-- 칸 2 -->
+  <text x="550" y="115" text-anchor="middle" font-size="22" font-weight="600" fill="#57606a">DB를 기다리는 요청</text>
+  <text x="550" y="200" text-anchor="middle" font-size="56" font-weight="800" fill="#1f2328">4.0배</text>
+  <text x="550" y="250" text-anchor="middle" font-size="21" font-weight="600" fill="#1f2328">DB 커넥션이 4배가 됐습니다</text>
+  <text x="550" y="300" text-anchor="middle" font-size="19" fill="#57606a">4대, 풀 10개씩 초당 1,877건</text>
+  <text x="550" y="330" text-anchor="middle" font-size="19" fill="#57606a">1대, 풀 40개 초당 1,873건</text>
+
+  <!-- 칸 3: 결론 칸 -->
+  <rect x="750" y="88" width="334" height="294" rx="10" fill="#eef6ff" stroke="#9cc7f5" stroke-width="1"/>
+  <text x="917" y="115" text-anchor="middle" font-size="22" font-weight="600" fill="#0b4f9c">느린 바깥 호출을 기다리는 요청</text>
+  <text x="917" y="200" text-anchor="middle" font-size="56" font-weight="800" fill="#0b4f9c">4.0배</text>
+  <text x="917" y="250" text-anchor="middle" font-size="21" font-weight="600" fill="#0b4f9c">요청 스레드가 4배가 됐습니다</text>
+  <text x="917" y="300" text-anchor="middle" font-size="19" fill="#24527f">4대, 스레드 800개 초당 3,917건</text>
+  <text x="917" y="330" text-anchor="middle" font-size="19" fill="#24527f">1대, 가상 스레드 초당 5,679건</text>
+
+  <text x="550" y="432" text-anchor="middle" font-size="21" fill="#1f2328">대수를 늘려 빨라진 만큼은 한 대 안의 커넥션과 스레드로도 얻을 수 있습니다</text>
+</svg>
