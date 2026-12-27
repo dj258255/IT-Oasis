@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch63-pg-read-timeout.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch63-pg-read-timeout.jpg
 title: 'PG 읽기 타임아웃의 트레이드오프'
 slug: project/be-commerce/be-commerce-ch63-pg-read-timeout
 description: 'PG 읽기 타임아웃 5초와 토스 공식 권장 60초를 같은 조건에서 쟀다. PG는 끊긴 호출도 끝까지 처리하므로 5초는 평소 결제의 10.2%를 결과 모름으로 만들었고 브라운아웃에서는 승인 호출을 16배 보냈다. 60초로 바꾸고 결제 화면도 그 시간까지 기다리게 했다.'

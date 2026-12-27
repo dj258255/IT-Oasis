@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/db-storage-03-hot-update-visibility-map.png
+coverImage: /uploads/covers/ai-generated/theory/db-storage-03-hot-update-visibility-map.jpg
 title: 'DB 스토리지 내부 ③: HOT Update와 Visibility Map'
 slug: theory/db-storage-03-hot-update-visibility-map
 description: PostgreSQL UPDATE는 MVCC 구현 특성상 write amplification이 발생할 수 있습니다. HOT(Heap-Only Tuple) Update가 조건부로 인덱스 갱신을 회피하고, Visibility Map이 조건부로 Index-Only Scan을 가능하게 합니다. fillfactor와 autovacuum, 인덱스 컬럼 설계가 그 조건을 만족시키는 실무적 지렛대입니다.

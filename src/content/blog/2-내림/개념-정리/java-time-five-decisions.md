@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/java-time-five-decisions.png
+coverImage: /uploads/covers/ai-generated/theory/java-time-five-decisions.jpg
 title: '자바에서 시간을 스마트하게 다루는 방법이란?'
 slug: theory/java-time-five-decisions
 description: '알리바바 클라우드 개발자 커뮤니티의 Java 시간 글 "如何才能在Java中优雅的操纵时间？"를 절 순서 그대로 따라가며 예제를 서울 시간대와 한국어 로캘로 바꿔 JDK 17, 21, 25에서 실행했습니다. 원문이 실행 결과나 문서와 다른 곳은 고쳐 적었고 서머타임, 월말 더하기, 시계 눈금, 포맷 문자, MySQL과 PostgreSQL의 저장 결과를 실행해 절마다 보탰습니다. 마지막 절에는 원문의 메서드 40개짜리 도구 클래스를 한국 기준으로 다시 실었습니다.'

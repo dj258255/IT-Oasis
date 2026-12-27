@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch35-cdc-default-was-slow.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch35-cdc-default-was-slow.jpg
 title: 'CDC 지연과 커넥터 기본값'
 slug: project/be-commerce/be-commerce-ch35-cdc-default-was-slow
 description: '사용자 활동 로그를 Debezium CDC로 나르게 바꾸고 재 보니 lag p95가 아웃박스의 139배(1,944ms 대 14ms)였다. 원인은 커넥터의 지연 설정을 적지 않은 것이었고 세 값을 명시하자 13ms로 같아졌다. 그 전에 반영률 0%·오류 로그 0건인 측정이 있었고 원인은 컨슈머 빈이 없던 것이었다.'

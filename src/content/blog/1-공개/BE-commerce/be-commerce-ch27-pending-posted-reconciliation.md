@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch27-pending-posted-reconciliation.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch27-pending-posted-reconciliation.jpg
 title: '지급 대사의 pending과 posted 경계'
 slug: project/be-commerce/be-commerce-ch27-pending-posted-reconciliation
 description: 'Modern Treasury는 ACH 입금을 pending 단계에서 잠정 대사해 하루를 앞당기고 posted가 오면 다시 대사합니다. BE-commerce 지급 대사는 금액이 맞아도 posted가 아니면 MATCHED로 올리지 않고 그 결과가 지급 확정의 유일한 입구입니다. 코드로 강제한 것과 합성 report로만 확인한 것을 나눠 적었습니다.'

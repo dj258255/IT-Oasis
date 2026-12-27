@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch9-batch-ownership.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch9-batch-ownership.jpg
 title: '정산 배치의 실행 단위와 배포 단위'
 slug: project/be-commerce/be-commerce-ch9-batch-ownership
 description: 'API 인스턴스를 둘로 늘리면 같은 애플리케이션 안의 정산 배치도 둘이 되고 한 대로 두면 배포마다 결제 요청이 멈춘다. 유니크 제약이 정하지 못하는 실행권을 어디서 정했는지, 같은 jar에 worker 프로파일을 더해 배포 단위만 나눈 뒤 중복 집계와 배포 중 실패가 어떻게 바뀌었는지 정리한다.'

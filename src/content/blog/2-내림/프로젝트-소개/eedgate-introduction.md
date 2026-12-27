@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/EEDGate/eedgate-introduction.png
+coverImage: /uploads/covers/ai-generated/project/EEDGate/eedgate-introduction.jpg
 title: 'EEDGate: LLM 워크플로우의 자기 개선 평가 루프'
 slug: project/eedgate/eedgate-introduction
 description: 'LLM 워크플로우를 실행하고, 실패를 분석하고, 규칙을 자동 생성하고, 회귀 테스트까지 하나의 루프로 연결하는 평가 엔진.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch16-no-hangul-on-the-list.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch16-no-hangul-on-the-list.jpg
 title: '제재 명단 이름 대조의 트레이드오프'
 slug: project/be-commerce/be-commerce-ch16-no-hangul-on-the-list
 description: '제재 스크리닝은 놓침과 오탐 중 무엇을 더 견딜지 정하는 일이다. 정산금 지급 경로에 UN 명단 대조를 붙이며 이름 점수에 생년월일·국적을 더한 기준, 한글 이름을 로마자 후보와 소리 키로 펼친 방법, 판정기를 지급 경로에 잇는 자리에서 정한 것을 정리한다.'

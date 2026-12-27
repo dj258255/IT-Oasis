@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/Joying/chat-live-storage-split.png
+coverImage: /uploads/covers/ai-generated/project/Joying/chat-live-storage-split.jpg
 title: '채팅이 흐르는 동안 DB를 옮긴다: 이중 쓰기부터 정본 교대까지 실측 기록'
 slug: project/joying/chat-live-storage-split
 description: '빌려조잉의 채팅 메시지 테이블을 전용 DB로 옮기는 과정을 구간마다 쟀습니다. 310만 행은 이중 쓰기, 백필, 검증으로 333초에 옮겼고 그동안 전달 유실과 순서 뒤집힘은 0이었습니다. 백필 상한은 초당 1만 행으로 정했습니다. 읽기 전환과 정본 교대는 약 14만 행 데이터에서 쟀고 교대와 되돌림에서 쓰기를 막은 시간은 473ms와 352ms였습니다. 전부 로컬 한 대에서 잰 값입니다.'

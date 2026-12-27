@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/jpa-persistence-context.png
+coverImage: /uploads/covers/ai-generated/theory/jpa-persistence-context.jpg
 title: 'JPA 영속성 컨텍스트와 트랜잭션 이해하기'
 slug: theory/jpa-persistence-context
 description: '@Transactional의 프록시 동작 원리, 영속성 컨텍스트의 1차 캐시와 더티 체킹, 전파 속성, 그리고 실무에서 자주 발생하는 함정까지 정리했습니다.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch13-residual-cause.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch13-residual-cause.jpg
 title: '대사 원인 분류 자동화의 판단 기준'
 slug: project/be-commerce/be-commerce-ch13-residual-cause
 description: '규칙이 후보를 내지 못한 대사 예외에 모델을 붙여 개발 표본에서 유형별 정확도 91~100%를 얻었지만 실제 잔여 분포에서는 규칙 분류기와 같은 답을 냈다. 손으로 쓴 표본이 실제 분포와 다를 때 생기는 착시와 규칙 대비 이득이 0일 때 모델을 끄는 기준을 정리한다.'

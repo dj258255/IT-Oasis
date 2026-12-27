@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch19-virtual-account-reversal.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch19-virtual-account-reversal.jpg
 title: '가상계좌 완료 상태의 되돌림'
 slug: project/be-commerce/be-commerce-ch19-virtual-account-reversal
 description: '토스 문서에 따르면 가상계좌는 입금 기한이 지나도 웹훅이 오지 않고 일부 은행은 입금 완료를 보낸 뒤 최대 2분 뒤에 되돌립니다. BE-commerce는 그 두 자리를 상태머신과 만료 배치로 막았지만 입금 웹훅을 그 상태머신에 잇는 연결은 아직 없습니다. 만든 것과 이어지지 않은 것을 코드 기준으로 나눴습니다.'

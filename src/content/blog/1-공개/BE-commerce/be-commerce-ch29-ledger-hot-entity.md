@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch29-ledger-hot-entity.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch29-ledger-hot-entity.jpg
 title: '결제 원장 hot entity의 트레이드오프'
 slug: project/be-commerce/be-commerce-ch29-ledger-hot-entity
 description: '원장에 강한 일관성을 적용해도 특정 계정과 판매자에 쓰기가 몰리면 처리량이 떨어진다. append-only 원장, 잔액 스냅샷, 직렬화 배치 사이에서 무엇을 측정했고 어떤 결과가 나와야 다음 선택으로 넘어가는지 정리했다.'

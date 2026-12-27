@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/portfolio-2026.png
+coverImage: /uploads/covers/ai-generated/portfolio-2026.jpg
 title: '범수: Backend Engineer 포트폴리오'
 slug: portfolio-2026
 description: 오픈소스 기여(Spring Boot, Apache Lucene), 1,215만 건 데이터로 자체 구축한 임베디드 검색 엔진 WikiEngine, 실시간 협업 워크스페이스 Balruno를 정리한 백엔드 엔지니어 포트폴리오입니다.

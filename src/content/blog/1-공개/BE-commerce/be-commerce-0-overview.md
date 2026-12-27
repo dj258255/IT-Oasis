@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-0-overview.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-0-overview.jpg
 title: 'BE-commerce 시리즈 안내'
 slug: project/be-commerce/be-commerce-0-overview
 description: 'BE-commerce는 주문·결제·정산·대사·추천을 하나의 Spring Modulith 애플리케이션으로 구현한 이커머스 백엔드입니다. 실패를 재현하고 측정해 경계를 정한 글을 영역별로 모았습니다.'

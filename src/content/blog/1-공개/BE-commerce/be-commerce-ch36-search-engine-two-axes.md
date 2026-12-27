@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch36-search-engine-two-axes.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch36-search-engine-two-axes.jpg
 title: '검색 엔진 도입 판단의 두 축'
 slug: project/be-commerce/be-commerce-ch36-search-engine-two-axes
 description: '검색 엔진을 넣을지는 지연과 검색 품질이라는 두 축이 따로 답을 가진다. 상품 목록 지연의 82.5%가 패싯 집계였고 측정 전에 정한 기준으로 재자 300ms를 넘긴 원인은 서버 포화였다. 패싯을 60초 캐시해 패싯 p95가 90.9ms에서 5.7ms로 줄어 지연 축에서는 엔진을 검토할 조건이 사라졌다. 품질 축(관련도 순위, 오타, 어형 변화, 동의어)은 이 글에서 재지 않았다.'

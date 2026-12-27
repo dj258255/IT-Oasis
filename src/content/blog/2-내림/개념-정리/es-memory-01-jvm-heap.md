@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/es-memory-01-jvm-heap.png
+coverImage: /uploads/covers/ai-generated/theory/es-memory-01-jvm-heap.jpg
 title: 'JVM 메모리 ①: Heap 세대 구조'
 slug: theory/es-memory-01-jvm-heap
 description: JVM Heap이 Young/Old Generation, Eden/Survivor로 나뉘는 이유와 NewRatio·SurvivorRatio 같은 튜닝 파라미터를 Oracle JDK 17 공식 문서 기준으로 뜯어봤습니다. G1에서 이 파라미터들을 왜 건드리면 안 되는지까지 짚습니다.

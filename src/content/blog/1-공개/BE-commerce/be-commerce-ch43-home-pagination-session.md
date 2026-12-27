@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch43-home-pagination-session.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch43-home-pagination-session.jpg
 title: '홈 다음 쪽의 커서 설계'
 slug: project/be-commerce/be-commerce-ch43-home-pagination-session
 description: '홈을 몇 행씩 나눠 만들면 다음 쪽은 앞 쪽에서 보여 준 것과 그 사이의 세션 활동을 입력으로 받아야 한다. 쪽 상태를 서버에 두지 않고 커서에 실은 이유와 사용자 30명 실측(쪽 사이 중복 0, 커서가 없으면 2쪽 평균 8.6개, 세션 반영 96.7~100%)을 정리한다.'

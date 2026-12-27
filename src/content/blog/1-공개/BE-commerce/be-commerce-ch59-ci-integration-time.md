@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch59-ci-integration-time.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch59-ci-integration-time.jpg
 title: 'CI 통합 테스트 시간의 분해와 선택 실행'
 slug: project/be-commerce/be-commerce-ch59-ci-integration-time
 description: 'PR마다 18~35분 걸리던 실 DB 통합 테스트 잡을 로그로 쪼개 전부 돌아도 3.2분, 바뀐 모듈만 돌면 1.7분으로 줄였다. 측정용 테스트는 매일 한 번 도는 워크플로로 옮기고 MySQL은 JVM당 한 번만 띄우고 Spring Modulith로 바뀐 모듈의 테스트만 고른다.'

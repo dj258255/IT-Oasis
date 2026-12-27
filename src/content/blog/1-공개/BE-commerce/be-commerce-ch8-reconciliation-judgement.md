@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch8-reconciliation-judgement.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch8-reconciliation-judgement.jpg
 title: '대사 근거를 한 화면에 모으는 구조'
 slug: project/be-commerce/be-commerce-ch8-reconciliation-judgement
 description: '결제 대사 담당자가 한 주문의 원인을 판단하려면 API 7회와 목록 검색 6회를 거쳐야 했다. 여러 도메인의 근거를 읽기 전용 타임라인으로 모으고 조회 일부가 실패하면 빠진 출처를 응답에 싣고 산수와 조회로 확정되는 원인만 규칙이 근거와 함께 제안하게 한 설계와 모듈 경계를 지킨 방법을 정리한다.'

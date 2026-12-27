@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/redis-caching-guide.png
+coverImage: /uploads/covers/ai-generated/theory/redis-caching-guide.jpg
 title: 'Redis와 캐싱, 왜 필요하고 어떻게 써야 할까'
 slug: theory/redis-caching-guide
 description: Redis의 내부 구조부터 캐시 전략(Cache-Aside, Write-Through 등), Spring Boot 통합, 실무 주의사항까지 캐싱의 모든 것을 정리한다.

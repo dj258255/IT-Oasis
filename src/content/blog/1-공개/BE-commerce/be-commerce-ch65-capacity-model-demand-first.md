@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch65-capacity-model-demand-first.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch65-capacity-model-demand-first.jpg
 title: '수요 가정과 용량 모델'
 slug: project/be-commerce/be-commerce-ch65-capacity-model-demand-first
 description: '용량 모델은 수요 가정을 공급 실측으로 나눈 표다. MAU 10만·30만·100만 가정에서 peak RPS를 유도해 쌓아 둔 실측과 대조하자 첫 병목은 모델 서버였고 MAU 약 7.5만에서 1대 상한을 넘는다. 수평 확장 예측은 빗나갔고 그 원인은 서비스 시간을 상수로 둔 가정이었다.'

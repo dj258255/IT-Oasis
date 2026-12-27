@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch62-soldout-queue-never-closed.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch62-soldout-queue-never-closed.jpg
 title: '한정 판매 대기열의 매진 판정'
 slug: project/be-commerce/be-commerce-ch62-soldout-queue-never-closed
 description: '재고 100개 상품에 300명이 몰린 부하에서 대기열은 판매 성공률을 높였고 매진 뒤 결제까지 갔다가 거절되는 헛걸음은 140건 그대로였다. 재고 0과 결제 결과 미확정 예약을 나눠 측정한 결과와 매진을 확정할 수 있는 조건을 정리한다.'

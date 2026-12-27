@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/es-memory-03-off-heap.png
+coverImage: /uploads/covers/ai-generated/theory/es-memory-03-off-heap.jpg
 title: 'JVM 메모리 ③: Off-heap과 Direct Memory'
 slug: theory/es-memory-03-off-heap
 description: JVM이 Heap 바깥에서 쓰는 메모리, 곧 DirectByteBuffer, MaxDirectMemorySize, mmap, Foreign Memory API를 Oracle 공식 문서와 OpenJDK 버그 트래커 기준으로 정리했습니다. 왜 Xmx만으로는 프로세스 메모리를 통제할 수 없는지.

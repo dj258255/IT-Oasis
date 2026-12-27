@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch2-concurrency-and-load.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch2-concurrency-and-load.jpg
 title: '결제 시스템의 동시성 경합 지점'
 slug: project/be-commerce/be-commerce-ch2-concurrency-and-load
 description: '재고 행, 포인트 계좌, 아웃박스, 커넥션 풀처럼 결제 시스템이 같은 자원을 두고 기다리는 자리를 실 MySQL에서 재고 자리마다 기다리는 방식을 정했습니다. 조건부 UPDATE 40ms, 한 행 상한 301/s, 데드락은 재시도, 포인트는 원자 증가입니다.'
