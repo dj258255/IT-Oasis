@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/replication-five-decisions.png
+coverImage: /uploads/covers/ai-generated/theory/replication-five-decisions.jpg
 title: '복제(상): 흔히 쓰는 복제 모델과 분산 시스템의 어려움'
 slug: theory/replication-five-decisions
 description: '메이퇀 기술 블로그의 "Replication（上）：常见复制模型&分布式系统挑战"를 절 순서대로 따라가며 주종, 다중 리더, 리더 없는 복제와 부분 실패, 네트워크, 시계의 문제를 정리했습니다. 원문이 공식 문서와 다른 곳은 그 자리에서 고쳤고 PostgreSQL로 잰 동기 수준별 커밋 지연과 쓴 직후 읽기의 실패 횟수, GitHub, Meta, Cloudflare, Aurora 같은 회사 사례를 해당 절에 붙였습니다.'

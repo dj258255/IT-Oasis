@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch17-db-rejected-it.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch17-db-rejected-it.jpg
 title: '미실행 경로의 검증 비용'
 slug: project/be-commerce/be-commerce-ch17-db-rejected-it
 description: '배포 단위 분리, 원장 잔액 조회, 아웃박스 복구, 데이터 이관처럼 문서와 테스트만으로 통과시킨 경로를 실제 실패 조건에서 끝까지 돌렸다. 잔액 조회 코드가 없었고 복구 옵션은 발동한 적이 없었으며 이관 대조는 한 건을 놓쳤고 enum 값은 MySQL이 거부했다.'

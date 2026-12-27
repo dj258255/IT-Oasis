@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch2-failure-design.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch2-failure-design.jpg
 title: '결제 타임아웃과 미확정 상태의 설계'
 slug: project/be-commerce/be-commerce-ch2-failure-design
 description: '결제 승인 응답이 없을 때 서버가 아는 것은 결과를 모른다는 사실뿐이다. 타임아웃을 UNKNOWN으로 보존해 복구 배치가 조회로 확정하고, 그동안의 재결제는 멱등키와 상태머신이 막으며, 승인 뒤 내부 실패는 보상 작업을 적재해 되돌리는 설계를 정리한다.'

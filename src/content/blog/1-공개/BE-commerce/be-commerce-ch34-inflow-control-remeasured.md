@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch34-inflow-control-remeasured.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch34-inflow-control-remeasured.jpg
 title: '요청 제한과 서버 용량의 차이'
 slug: project/be-commerce/be-commerce-ch34-inflow-control-remeasured
 description: '요청 제한은 일정 시간에 몇 건을 안으로 들여보낼지 정하는 장치이고 서버가 지속 처리할 수 있는 양은 따로 재야 한다. 결제 API 앞 Redis 필터(사용자별 5건/초, 전역 100건/초)를 세 번 재며 단일 계정과 닫힌 루프가 왜 용량을 보여 주지 못하는지, 개방 루프에서 성능이 꺾이는 구간(100~120건/초)을 어떻게 찾았는지 정리한다.'

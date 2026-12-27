@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch10-ruler-first.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch10-ruler-first.jpg
 title: '모델 초안의 숫자 출처 검증'
 slug: project/be-commerce/be-commerce-ch10-ruler-first
 description: '모델을 붙이기 전에 포트와 숫자 검증기부터 만들었다. 실제 데이터를 넣자 검증기가 분류기가 계산한 진짜 270원을 출처에 없다며 반려했고 고친 뒤에도 반복 실행에서만 드러나는 결함이 둘 더 나왔다.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/semaphore-mutex-sync.png
+coverImage: /uploads/covers/ai-generated/theory/semaphore-mutex-sync.jpg
 title: '세마포어와 뮤텍스 - 동기화 메커니즘의 이해'
 slug: theory/semaphore-mutex-sync
 description: 임계영역, 세마포어, 뮤텍스의 개념과 차이를 OS 레벨부터 Java 구현까지 정리하고, 실무에서 흔히 혼동하는 부분을 명확히 해봤습니다.

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/hobby/kernel-hobby-03-exec-and-shell.png
+coverImage: /uploads/covers/ai-generated/hobby/kernel-hobby-03-exec-and-shell.jpg
 title: 'exec와 유저공간 셸'
 slug: hobby/kernel-hobby-03-exec-and-shell
 description: 작은 유닉스의 마지막 조각. 실행 중인 프로세스를 디스크의 다른 프로그램으로 바꾸는 런타임 exec(), 그리고 sleep/wakeup·read·wait로 커널 밖에서 도는 유저공간 셸까지. 셸이 fork+exec로 디스크 프로그램을 띄우는 유닉스의 핵심 루프를 완성한다.

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/IT Oasis/it-oasis-blog-intro.png
+coverImage: /uploads/covers/ai-generated/project/IT Oasis/it-oasis-blog-intro.jpg
 title: 'IT Oasis: 이 블로그를 직접 만든 과정'
 slug: project/it-oasis/it-oasis-blog-intro
 description: 'Astro 기반 정적 블로그를 직접 설계하고 구축한 과정. 직접 만든 이유와 기술 스택을 고른 기준을 다룬다.'

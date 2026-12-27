@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch41-late-events-merge.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch41-late-events-merge.jpg
 title: '순서에 무관한 이벤트 병합'
 slug: project/be-commerce/be-commerce-ch41-late-events-merge
 description: '순서를 전제로 늦게 온 이벤트를 버리던 병합 규칙이 온라인 컨텍스트와 오프라인 재계산을 0%로 갈라놓았다. 사용자별 순서 보장을 사는 대신 병합을 순서에 무관하게 바꿔 100%를 맞췄고 목록 길이로 세던 창 집계는 유형별 카운터로 바꿨다.'

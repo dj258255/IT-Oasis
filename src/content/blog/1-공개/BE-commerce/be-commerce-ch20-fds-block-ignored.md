@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch20-fds-block-ignored.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch20-fds-block-ignored.jpg
 title: 'FDS 판정과 승인 경로의 결합 조건'
 slug: project/be-commerce/be-commerce-ch20-fds-block-ignored
 description: 'FDS 판정을 승인 경로에 넣지 않은 이유를 지연이라고 적어 두었지만 승인과 같이 돌려 재 보니 판정은 p99 3~5ms였습니다. 지연을 지운 뒤에도 연결하려면 판정 데이터의 최신성, 오탐 비용, 판정 인프라 장애 시 결제 정책이 먼저 정해져야 합니다.'

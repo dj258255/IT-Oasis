@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch14-when-the-ruler-says-yes.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch14-when-the-ruler-says-yes.jpg
 title: '운영 자동화에 모델을 켜는 기준'
 slug: project/be-commerce/be-commerce-ch14-when-the-ruler-says-yes
 description: '결제 운영 업무 세 곳에 로컬 LLM을 붙이고 켜고 끈 기준을 정리한다. 규칙이 기권한 장애 로그 진단과 폴백을 갖춘 운영자용 요약은 켰고 대사 원인 분류는 남은 구멍도 규칙으로 풀려 껐다. 기준은 정확도 하나가 아니고 기존 방법이 못 하는 일이 있는지, 폴백이 있는지, 최종 권한이 사람에게 있는지다.'

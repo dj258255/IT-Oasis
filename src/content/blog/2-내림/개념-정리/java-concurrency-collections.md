@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/java-concurrency-collections.png
+coverImage: /uploads/covers/ai-generated/theory/java-concurrency-collections.jpg
 title: 'Java 동시성 컬렉션과 유틸리티'
 slug: theory/java-concurrency-collections
 description: ConcurrentHashMap, CopyOnWriteArrayList, BlockingQueue 등 java.util.concurrent 패키지의 고성능 동시성 자료구조와 동작 원리를 정리한다.

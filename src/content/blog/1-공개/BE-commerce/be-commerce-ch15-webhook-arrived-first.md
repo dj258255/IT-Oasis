@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch15-webhook-arrived-first.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch15-webhook-arrived-first.jpg
 title: '먼저 도착한 웹훅의 보류와 재처리'
 slug: project/be-commerce/be-commerce-ch15-webhook-arrived-first
 description: '자체 목 PG가 승인 응답 뒤에만 웹훅을 보내도록 만들어 선행 웹훅 경로를 놓쳤다. 결제 행이 아직 없을 때 예외를 던지면 보류 상태까지 롤백되는 문제를 재현하고 먼저 온 웹훅을 보류 후 재처리하는 구조로 바꾼 과정을 정리한다.'

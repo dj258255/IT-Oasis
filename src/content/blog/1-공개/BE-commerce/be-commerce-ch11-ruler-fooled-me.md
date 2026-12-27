@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch11-ruler-fooled-me.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch11-ruler-fooled-me.jpg
 title: '자동 채점 점수와 발송 가능성의 차이'
 slug: project/be-commerce/be-commerce-ch11-ruler-fooled-me
 description: '결제 상담 초안을 자동 채점하는 루브릭은 평균 4.97/5점을 줬지만 사람이 블라인드로 쓴 답과는 편집 거리 중앙값이 45.6%였다. 루브릭을 조이면 정상 문장을 놓치고 고객 영향을 요구하면 모델이 모르는 것까지 단언했으며 다른 계열 심판도 틀렸다. 검사마다 책임 범위를 좁힌 기준을 정리한다.'

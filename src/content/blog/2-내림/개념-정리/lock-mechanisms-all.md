@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/lock-mechanisms-all.png
+coverImage: /uploads/covers/ai-generated/theory/lock-mechanisms-all.jpg
 title: '락 메커니즘의 모든 것 - 하드웨어부터 분산 시스템까지'
 slug: theory/lock-mechanisms-all
 description: CPU의 원자 명령어(CAS, TAS)부터 OS 레벨 락, 애플리케이션 락, DB 락, 분산 락까지 락 메커니즘의 전체 스펙트럼을 정리한다.

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch23-receiver-decides-guards.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch23-receiver-decides-guards.jpg
 title: 'AI 출력의 안전 기준은 수신자에 따라 달라져야 하는가'
 slug: project/be-commerce/be-commerce-ch23-receiver-decides-guards
 description: '앞 편의 사실 묶음·검증기·포트를 운영자용 서술에 그대로 재사용했다. 받는 사람이 상담원이 아니라 운영자라 가드가 오히려 줄었고, 숫자로 28% 짧아진 것을 개선으로 읽은 것이 나중에 틀린 것으로 드러났다.'

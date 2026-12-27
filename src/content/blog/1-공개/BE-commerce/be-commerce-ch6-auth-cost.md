@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch6-auth-cost.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch6-auth-cost.jpg
 title: '비밀번호 검증 알고리즘의 트레이드오프'
 slug: project/be-commerce/be-commerce-ch6-auth-cost
 description: 'bcrypt와 Argon2id는 공격자에게 비용을 물리는 자리가 다르고 그 비용은 로그인을 받는 서버도 똑같이 치른다. 같은 힙에서 두 계열을 재고 파라미터와 동시 실행 상한을 정한 기준을 정리한다.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch61-deadline-propagation.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch61-deadline-propagation.jpg
 title: '결제 데드라인 전파의 효과와 한계'
 slug: project/be-commerce/be-commerce-ch61-deadline-propagation
 description: 'PG가 느리면 고객이 이미 화면을 떠난 결제도 PG 동시 호출 상한의 자리를 끝까지 차지한다. 요청에 남은 시간을 싣고 시간이 다 된 결제는 PG를 부르기 전에 끝내게 하자 PG 호출은 예측한 30%에 못 미치는 8.4%만 줄고 상한 거절은 609건에서 169건으로 줄었다. 결제 화면과 똑같이 움직이는 고객으로 다시 재자 뺀 결제는 0건이었다.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch32-unknown-drain-time.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch32-unknown-drain-time.jpg
 title: '미확정 결제 복구 시간의 하한과 상한'
 slug: project/be-commerce/be-commerce-ch32-unknown-drain-time
 description: 'PG 타임아웃으로 쌓인 미확정 결제 887건이 전부 확정되기까지의 시간은 코드 상수 1분이 정했고 청크를 줄이자 청크 ÷ 주기가 정했다. 두 식으로 기본 설정에서 1,351건은 약 3.7분, 1만 건은 약 20분이 걸린다고 미리 계산된다. 같은 이유로 적체 알림은 가장 오래된 건의 나이에 건다.'

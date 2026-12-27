@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/ai/Verification/unit-tests-in-ai-coding.png
+coverImage: /uploads/covers/ai-generated/ai/Verification/unit-tests-in-ai-coding.jpg
 title: 'AI 코딩에서 단위 테스트가 맡는 세 가지 일: 검수, 안전망, 요구사항 전달'
 slug: ai/verification/unit-tests-in-ai-coding
 description: '메이퇀 기술 블로그가 정리한 단위 테스트의 세 쓰임새를 옮기고 그중 요구사항을 테스트로 건네는 방식에서 드는 비용과 테스트가 틀렸을 때의 행동을 b-studio에서 36회 돌려 쟀습니다. 맞는 테스트를 건넨 9회의 토큰은 말만 준 9회의 0.96배로 실행 전에 적어 둔 범위 안이었고 값 하나가 요청과 다른 테스트를 건넨 18회에서는 에이전트가 모두 테스트를 따랐습니다. 그래서 건넨 테스트 옆에 두는 확인 하나를 적었습니다.'

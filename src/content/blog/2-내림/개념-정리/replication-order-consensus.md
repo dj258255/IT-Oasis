@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/replication-order-consensus.png
+coverImage: /uploads/covers/ai-generated/theory/replication-order-consensus.jpg
 title: '복제(하): 트랜잭션, 일관성, 합의'
 slug: theory/replication-order-consensus
 description: '메이퇀 기술 블로그의 "Replication（下）：事务，一致性与共识"를 절 순서 그대로 따라가며 트랜잭션, 내부 일관성, 합의, Kafka의 복제를 정리했습니다. 원문이 공식 문서나 논문과 다른 곳은 그 자리에서 고쳐 적었고 etcd 세 대, PostgreSQL 두 대, Kafka 한 대로 직접 실행한 읽기 지연과 끊긴 노드의 동작, 리더 교체 중의 쓰기, 조정자가 멈춘 2PC의 잠금, 열린 트랜잭션에 붙잡히는 컨슈머를 해당 절에 넣었습니다. Google, Roblox, Amazon, PingCAP, OceanBase, 텐센트, 앤트그룹, Confluent, 메이퇀이 공개한 글과 논문에서 옮긴 사례도 내부 일관성과 합의 장부터 해당 절에 붙였습니다.'

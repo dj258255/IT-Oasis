@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/mysql-storage-scaling.png
+coverImage: /uploads/covers/ai-generated/theory/mysql-storage-scaling.jpg
 title: 'MySQL 용량이 부족할 때: 콘텐츠 저장 아키텍처 탐구'
 slug: theory/mysql-storage-scaling
 description: 'FULLTEXT 인덱스가 디스크를 287GB까지 먹은 경험에서 출발해, 현업 7개 플랫폼의 콘텐츠 저장 방식, InnoDB 압축의 동작 원리, Object Storage 이동의 함정, Vertical Partitioning까지 정리합니다.'

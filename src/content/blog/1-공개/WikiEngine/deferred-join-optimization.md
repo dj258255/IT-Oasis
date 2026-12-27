@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/WikiEngine/deferred-join-optimization.png
+coverImage: /uploads/covers/ai-generated/project/WikiEngine/deferred-join-optimization.jpg
 title: 'Deferred Join 적용기: 기대한 40배 vs 현실 13%'
 slug: project/wikiengine/deferred-join-optimization
 description: 1,475만 건 OFFSET 페이지네이션에 Deferred Join을 적용하고, EXPLAIN으로 기대만큼 빠르지 않은 이유를 분석한다. Slack·Twitter 등 실서비스의 Keyset Pagination 사례와 비교하며 다음 단계를 도출한다.

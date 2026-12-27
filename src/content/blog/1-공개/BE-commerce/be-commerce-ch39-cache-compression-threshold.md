@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch39-cache-compression-threshold.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch39-cache-compression-threshold.jpg
 title: '캐시 압축 임계값의 기준'
 slug: project/be-commerce/be-commerce-ch39-cache-compression-threshold
 description: 'Redis 캐시 값을 압축하면 187B에서는 원본보다 7% 커지고 1KB에서는 66% 줄었다. 손익이 갈리는 교차점은 187~279B였고 임계값은 여유를 둔 1KB로 정했다. 코덱은 SNAPPY가 LZ4보다 CPU를 덜 썼는데 실행 jar 안에서 LZ4가 Java 구현으로 돌고 있었다. 값은 정했지만 적용할 캐시가 없어 켜지 않았다.'

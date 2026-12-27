@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch42-search-quality-engines.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch42-search-quality-engines.jpg
 title: '검색 엔진 선택의 품질 기준'
 slug: project/be-commerce/be-commerce-ch42-search-quality-engines
 description: '오타와 어형 변화가 섞인 검색어에서 nDCG@10이 지금 검색(LIKE) 0.071, MySQL FULLTEXT 0.324, Lucene 0.808, Elasticsearch 0.814, OpenSearch 0.798이었다. 측정 전에 정한 기준대로 엔진을 넣었고 세 엔진의 품질 차이가 0.02 안이라 운영 비용으로 앱 안 Lucene을 골랐다. 1차에서는 오타 허용이 blazer를 lazer에 밀리게 했다.'

@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/hobby/kernel-hobby-07-copy-on-write.png
+coverImage: /uploads/covers/ai-generated/hobby/kernel-hobby-07-copy-on-write.jpg
 title: 'Copy-on-Write fork: 복사를 미루는 기술'
 slug: hobby/kernel-hobby-07-copy-on-write
 description: fork는 주소공간을 통째로 복사한다. 하지만 대부분의 자식은 곧장 exec해 그 복사본을 버린다. Copy-on-Write는 이 낭비를 없앤다. fork 때는 페이지를 복사하지 않고 부모와 읽기 전용으로 공유하다가, 누군가 쓰는 "그 순간"에만 복제한다. 물리 페이지 참조 카운트와 쓰기 페이지 폴트로 이걸 구현하고, 우리 커널만의 설계 제약(스택은 공유 못 한다)과 그 트레이드오프까지 짚는다.

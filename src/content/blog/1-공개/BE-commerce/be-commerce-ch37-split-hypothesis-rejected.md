@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch37-split-hypothesis-rejected.png
+coverImage: /uploads/covers/ai-generated/project/be-commerce/be-commerce-ch37-split-hypothesis-rejected.jpg
 title: '정산 분리 가설과 포인트 적립 경합'
 slug: project/be-commerce/be-commerce-ch37-split-hypothesis-rejected
 description: '"정산 배치가 결제를 느리게 한다"는 가설은 배치를 7번 연달아 돌려도 결제 p95가 변하지 않아 기각했다. 커넥션 풀 20개 중 최대 15개를 썼고 대기는 0이었다. 같은 실험의 1차 실행에서는 결제 승인 70%가 500으로 무너졌고 원인은 포인트 적립의 낙관적 락 충돌이었다. 적립을 DB 원자 증가로 바꿔 같은 최악 조건의 승인 성공률을 39.6%에서 100%로 올렸다.'

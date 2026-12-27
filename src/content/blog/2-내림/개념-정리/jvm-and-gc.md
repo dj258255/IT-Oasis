@@ -1,5 +1,5 @@
 ---
-coverImage: /uploads/covers/ai-generated/theory/jvm-and-gc.png
+coverImage: /uploads/covers/ai-generated/theory/jvm-and-gc.jpg
 title: 'JVM과 Garbage Collection 이해하기'
 slug: theory/jvm-and-gc
 description: JVM 메모리 시리즈의 출발점. Class Loader, Runtime Data Areas, Execution Engine, JIT 컴파일러까지 JVM 아키텍처 전반을 정리하고, Heap 구조·GC 알고리즘 같은 메모리 세부 주제는 ①~⑤편으로 이어갑니다.
