@@ -30,10 +30,10 @@ CI=true pnpm build && node scripts/check-links.mjs dist   # 배포와 같은 조
 | `src/data/topics.ts` | 주제 열 개. 공개 글에 `topics`가 없으면 빌드가 멈춥니다 |
 | `src/data/categories/`, `src/data/projects/`, `src/data/site/` | 카테고리, 프로젝트 소개, 사이트 설정(JSON) |
 | `src/pages/`, `src/layouts/`, `src/components/`, `src/styles/` | 화면 |
-| `public/uploads/` | 글에 쓰는 그림. 글 주소와 같은 경로 아래 둡니다 |
-| `scripts/` | `check-content.mjs`(dev·build 전 글의 폴더와 공개 상태, `slug`를 대조), `content-gate.mjs`(빌드 결과에 빠진 글이 없는지 셈), `check-links.mjs`(내부 링크 검사) |
+| `public/uploads/` | 글에 쓰는 그림. 글의 `slug`와 비슷한 경로 아래 둡니다. 표지는 `covers/ai-generated/`의 JPEG이고 링크 미리보기에만 쓰입니다 |
+| `scripts/` | `check-content.mjs`(dev·build 전 글의 폴더와 공개 상태, 파일 이름, `slug`를 대조), `content-gate.mjs`(빌드 결과에 빠진 글이 없는지 셈), `check-links.mjs`(내부 링크 검사) |
 | `tools/covers/`, `tools/diagrams/` | 표지와 도식 SVG 생성기. 사용법은 각 폴더의 README |
-| `labs/de-study/` | "DE 공부" 시리즈 실습 코드. 글이 이 경로를 링크하므로 옮기지 않습니다 |
+| `labs/de-study/`, `labs/app-scale/` | "DE 공부" 시리즈와 앱 서버 스케일 아웃 글의 실습 코드. 글이 이 경로를 링크하므로 옮기지 않습니다 |
 | `.github/workflows/deploy.yml` | main 푸시 시 빌드, 누락 글 재시도, 링크 검사 후 Pages 배포 |
 
 ## 배포
@@ -43,6 +43,7 @@ main에 머지되면 GitHub Actions가 배포합니다. Astro 콘텐츠 동기�
 ## 글 규칙
 
 - 글 주소는 `slug`가 정합니다(`/blog/<slug>`). 폴더는 찾기 쉽게 나눈 것이라 옮겨도 주소가 바뀌지 않습니다. 이미 낸 글의 `slug`는 바꾸지 않습니다.
+- 파일 이름은 순번이나 날짜로 시작합니다. 한 시리즈를 순서대로 읽는 영역(BE-commerce, 데이터 엔지니어링, 자격증, 직접 만들기의 DB와 커널과 JVM)은 `05-cluster-architecture.md`처럼 `seriesOrder`를, 나머지는 `2026-02-28-lucene-decision.md`처럼 `date`를 씁니다. 뒤는 짧은 영어 이름입니다.
 - 공개 상태를 바꾸면 파일도 맞는 폴더로 옮깁니다. 어긋나면 빌드가 멈춥니다.
 - 글 `date`는 처음 쓴 날로 고정하고 고쳐도 바꾸지 않습니다.
 - 목록에서 내린 글은 지우지 않고 `unlisted: true`로 둡니다. 주소는 유지됩니다.

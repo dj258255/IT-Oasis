@@ -3,6 +3,10 @@
 글 썸네일(`coverImage`)을 rough.js 손그림으로 만든다.
 `tools/diagrams/draw.mjs` 를 그대로 쓴다. 도화지·팔레트·획이 같아야 글 안 도식과 커버가 같은 결로 보인다.
 
+> 지금 글의 표지는 이 생성기의 SVG가 아니라 `public/uploads/covers/ai-generated/`의 JPEG다.
+> `apply.mjs`를 돌리면 `coverImage`가 SVG 경로로 덮이니 표지 방식을 되돌릴 때만 쓴다.
+> 명세의 id에는 이름을 바꾸기 전 주소(`project/pay/...`)가 남아 있어 그 글은 찾지 못한다.
+
 ## 실행
 
 ```
