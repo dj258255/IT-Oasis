@@ -2,6 +2,7 @@ import { readFileSync, existsSync } from 'fs';
 import { render } from '../diagrams/draw.mjs';
 import { compose, LAYOUTS, takeOverflow } from './compose.mjs';
 import { MOTIFS } from './motifs.mjs';
+import { postPath } from './posts-by-id.mjs';
 import { pilot } from './specs/pilot.mjs';
 import { posts } from './specs/posts.mjs';
 
@@ -9,7 +10,6 @@ const specs = [...pilot, ...posts];
 
 // 빌드에 캔버스가 없어 글자 폭을 실제로 잴 수 없다. 그래서 렌더하면서
 // fit() 이 남긴 넘침 기록을 모아 검사한다. 100편을 눈으로 다 볼 수 없을 때의 안전망이다.
-const BLOG = '../../src/content/blog';
 const OUT = process.argv[2] || '../../public/uploads/covers';
 const problems = [];
 
@@ -18,9 +18,9 @@ for (const spec of specs) {
   if (seen.has(spec.id)) problems.push(`id 중복: ${spec.id}`);
   seen.add(spec.id);
 
-  const md = `${BLOG}/${spec.id}.md`;
-  if (!existsSync(md)) {
-    problems.push(`글이 없음: ${md}`);
+  const md = postPath(spec.id);
+  if (!md) {
+    problems.push(`글이 없음: ${spec.id}`);
     continue;
   }
   const src = readFileSync(md, 'utf8');

@@ -33,6 +33,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Check content folders
+        run: node scripts/check-content.mjs
+
       # Astro glob 콘텐츠 로더가 CI 콜드 빌드에서 일부 글을 비결정적으로 조용히
       # 누락시킨다. 다만 콘텐츠 데이터 스토어(node_modules/.astro)는 빌드 간
       # '누적'되므로, 스토어를 유지한 채 재빌드하면 빠진 글이 채워져 전량에 도달한다.

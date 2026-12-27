@@ -18,7 +18,7 @@ export interface HubDomain {
   /** 저장소의 실제 패키지·영역 이름 */
   modules: string[];
   doc: { label: string; url: string };
-  /** 공개 글 id (src/content/blog 기준, 확장자 없음). 순서는 seriesOrder로 다시 정렬한다. */
+  /** 공개 글 id (글의 slug). 순서는 seriesOrder로 다시 정렬한다. */
   posts: string[];
   /** 지도 격자 위치 (데스크톱 4열 × 2행) */
   col: number;
