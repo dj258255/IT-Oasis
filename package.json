@@ -4,8 +4,8 @@
   "version": "0.0.1",
   "packageManager": "pnpm@11.0.9",
   "scripts": {
-    "dev": "node scripts/ensure-blog-folders.mjs && astro dev",
-    "build": "node scripts/ensure-blog-folders.mjs && astro build",
+    "dev": "node scripts/check-content.mjs && astro dev",
+    "build": "node scripts/check-content.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },

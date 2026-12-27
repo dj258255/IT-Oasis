@@ -86,7 +86,13 @@ function isProjectPost(post: BlogPost, projectCategories: Set<string>): boolean 
 export async function getBuildablePosts() {
   return (await getCollection('blog'))
     .filter((p) => !p.data.draft)
-    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+    // 날짜가 같으면 읽힌 순서(파일 위치)에 맡기지 않고 시리즈 뒤 편, 그다음 id 역순으로 고정한다.
+    .sort(
+      (a, b) =>
+        b.data.date.valueOf() - a.data.date.valueOf() ||
+        (b.data.seriesOrder ?? 0) - (a.data.seriesOrder ?? 0) ||
+        (a.id < b.id ? 1 : -1),
+    );
 }
 
 /**

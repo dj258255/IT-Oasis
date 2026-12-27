@@ -11,8 +11,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const slugify = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}\-_]+/gu, '-').replace(/^-+|-+$/g, '');
-
 const walk = (dir) =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const full = path.join(dir, entry.name);
@@ -33,7 +31,9 @@ for (const file of walk('src/content/blog')) {
     unlisted += 1;
     continue;
   }
-  expected.add(file.replace(/^src\/content\/blog\//, '').replace(/\.md$/, '').split('/').map(slugify).join('/'));
+  // 주소는 폴더가 아니라 slug가 정한다. slug 누락은 check-content.mjs가 막는다.
+  const slug = head.match(/^slug:\s*['"]?([^'"\n]+?)['"]?\s*$/m)?.[1];
+  expected.add(slug ?? file);
 }
 
 const built = new Set();

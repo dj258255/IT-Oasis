@@ -49,12 +49,13 @@ firebase-debug.log
 pay-research/
 
 # 이력서·자소서 등 개인 작업 공간 (절대 공개 금지)
-_workspace/
+# 실제 폴더는 저장소 밖에 있고 여기에는 링크만 남을 수 있다. 슬래시를 붙이면 링크를 못 막는다.
+_workspace
 
 # python artifacts
 __pycache__/
 
-# 지원·면접·포트폴리오 자료는 _workspace/ 에만 둔다. 루트에 다시 생겨도 올라가지 않게 막는다
+# 지원·면접·포트폴리오 자료는 저장소 밖에 둔다. 루트에 다시 생겨도 올라가지 않게 막는다
 /*.pptx
 /*.ppt
 /*.docx
