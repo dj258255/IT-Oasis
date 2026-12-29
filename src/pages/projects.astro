@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { projects, projectTypeLabels } from '../data/projects';
+import { AI_WORKKIT_URL, projectGroups } from '../data/projects';
 import { base } from '../lib/config';
 
 const linkList = (field: unknown, fallbackLabel: string) =>
@@ -14,77 +14,97 @@ const linkList = (field: unknown, fallbackLabel: string) =>
 <BaseLayout title="프로젝트 — IT Oasis">
   <h1 class="text-[28px] sm:text-[32px] font-bold leading-[1.3] tracking-[-0.02em]">프로젝트</h1>
 
-  <div class="text-links mt-5" role="group" aria-label="프로젝트 분류">
-    <button type="button" class="is-active" data-project-filter="featured" aria-pressed="true">팀·사이드 프로젝트</button>
-    <button type="button" data-project-filter="team" aria-pressed="false">팀 프로젝트</button>
-    <button type="button" data-project-filter="side" aria-pressed="false">사이드 프로젝트</button>
-    <button type="button" data-project-filter="toy" aria-pressed="false">토이 프로젝트</button>
-    <button type="button" data-project-filter="all" aria-pressed="false">전체</button>
-  </div>
+  <nav class="text-links mt-5" aria-label="프로젝트 묶음">
+    {projectGroups.map((group) => <a href={`#${group.id}`}>{group.title}</a>)}
+  </nav>
 
-  <ul class="mt-6 m-0 p-0 list-none">
-    {projects.map((project) => {
-      const links = [
-        ...(project.story ? [{ label: '스토리', url: `${base}${project.hub ?? project.story}` }] : []),
-        ...linkList(project.website, '웹사이트'),
-        ...linkList(project.github, '깃허브'),
-      ];
-      return (
-        <li class="project-item" data-project-type={project.projectType} hidden={project.projectType === 'toy'}>
-          <h2 class="project-title">
-            {project.story ? <a href={`${base}${project.hub ?? project.story}`}>{project.title}</a> : project.title}
-          </h2>
-          <p class="project-meta">{projectTypeLabels[project.projectType]} &middot; {project.date}</p>
-          <p class="project-desc">{project.description}</p>
-          {project.tags.length > 0 && <p class="project-tags">{project.tags.join(' · ')}</p>}
-          {links.length > 0 && (
-            <p class="project-links">
-              {links.map((l) => <a href={l.url} target={l.url.startsWith('http') ? '_blank' : undefined} rel={l.url.startsWith('http') ? 'noopener noreferrer' : undefined}>{l.label}</a>)}
-            </p>
-          )}
-        </li>
-      );
-    })}
-  </ul>
+  {projectGroups.map((group) => (
+    <section class="group" id={group.id} aria-labelledby={`${group.id}-title`}>
+      <h2 class="group-title" id={`${group.id}-title`}>{group.title}</h2>
+      <p class="group-summary">
+        {group.summary}
+        {group.link && <> <a href={group.link.url} target="_blank" rel="noopener noreferrer">{group.link.label}</a></>}
+      </p>
+      <ul class="m-0 p-0 list-none">
+        {group.projects.map((project) => {
+          const links = [
+            ...(project.story ? [{ label: '스토리', url: `${base}${project.hub ?? project.story}` }] : []),
+            ...linkList(project.website, '웹사이트'),
+            ...linkList(project.github, '깃허브'),
+          ];
+          return (
+            <li class="project-item">
+              <h3 class="project-title">
+                {project.story ? <a href={`${base}${project.hub ?? project.story}`}>{project.title}</a> : project.title}
+              </h3>
+              <p class="project-meta">{project.date}</p>
+              <p class="project-desc">{project.description}</p>
+              {project.tags.length > 0 && <p class="project-tags">{project.tags.join(' · ')}</p>}
+              {links.length > 0 && (
+                <p class="project-links">
+                  {links.map((l) => <a href={l.url} target={l.url.startsWith('http') ? '_blank' : undefined} rel={l.url.startsWith('http') ? 'noopener noreferrer' : undefined}>{l.label}</a>)}
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      {group.repoSets?.map((set) => (
+        <div class="repo-set">
+          <h3 class="repo-set-title">{set.title}</h3>
+          <dl class="repo-list">
+            {set.repos.map((repo) => (
+              <div class="repo-row">
+                <dt><a href={`${AI_WORKKIT_URL}/${repo.name}`} target="_blank" rel="noopener noreferrer">{repo.name}</a></dt>
+                <dd>{repo.summary}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      ))}
+    </section>
+  ))}
 </BaseLayout>
 
-<script>
-  function initProjectFilter() {
-    const filterButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-project-filter]'));
-    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-project-type]'));
-    if (filterButtons.length === 0) return;
-
-    function apply(filter: string) {
-      items.forEach((item) => {
-        const type = item.dataset.projectType;
-        item.hidden = filter === 'all' ? false : filter === 'featured' ? type === 'toy' : type !== filter;
-      });
-      filterButtons.forEach((button) => {
-        const active = button.dataset.projectFilter === filter;
-        button.classList.toggle('is-active', active);
-        button.setAttribute('aria-pressed', String(active));
-      });
-    }
-
-    const ac = new AbortController();
-    (window as any).__projectFilterAC?.abort();
-    (window as any).__projectFilterAC = ac;
-    filterButtons.forEach((button) => {
-      button.addEventListener('click', () => apply(button.dataset.projectFilter || 'featured'), { signal: ac.signal });
-    });
-  }
-
-  initProjectFilter();
-  document.addEventListener('astro:page-load', initProjectFilter);
-</script>
-
 <style>
+  .group { margin-top: 3.5rem; scroll-margin-top: 5rem; }
+  .group-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  .group-summary {
+    margin: 0.5rem 0 0;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid #1f2328;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  :global(.dark) .group-summary { border-bottom-color: #d1d9e0; }
+  .group-summary a, .repo-row a {
+    color: #1a6aa0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  :global(.dark) .group-summary a, :global(.dark) .repo-row a { color: #8db8d0; }
+  .repo-set { padding: 1.4rem 0; border-top: 1px solid #d1d9e0; }
+  :global(.dark) .repo-set { border-top-color: #3d444d; }
+  .repo-set-title { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.4; }
+  .repo-list { margin: 0.7rem 0 0; }
+  .repo-row { display: grid; grid-template-columns: 10rem 1fr; gap: 0 1rem; padding: 0.3rem 0; font-size: 16px; line-height: 1.6; }
+  .repo-row dt { font-weight: 600; }
+  .repo-row dd { margin: 0; }
+  @media (max-width: 560px) {
+    .repo-row { grid-template-columns: 1fr; padding: 0.5rem 0; }
+  }
   .project-item {
     padding: 1.4rem 0;
     border-bottom: 1px solid #d1d9e0;
   }
   :global(.dark) .project-item { border-bottom-color: #3d444d; }
-  .project-item[hidden] { display: none; }
+  .group > ul > .project-item:last-child { border-bottom: 0; }
   .project-title {
     margin: 0;
     font-size: 19px;

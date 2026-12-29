@@ -1,5 +1,5 @@
 {
-  "title": "db-hobby — C로 만든 미니 RDBMS",
+  "title": "db-hobby: C로 만든 미니 RDBMS",
   "description": "psql로 접속해 SQL을 실행할 수 있고, 저장·인덱스·트랜잭션·복구·복제를 직접 구현한 C 기반 학습용 RDBMS입니다.",
   "image": "/uploads/project/db-hobby/cover.svg",
   "tags": [

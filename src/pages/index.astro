@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostList from '../components/PostList.astro';
-import { projects, projectTypeLabels } from '../data/projects';
+import { projectGroupLabel, projectGroups, type Project } from '../data/projects';
 import { getFeedPosts } from '../lib/posts';
 import { base, getSiteSettings } from '../lib/config';
 
@@ -9,9 +9,9 @@ const siteSettings = getSiteSettings();
 
 // 최신 글 = 프로젝트 개발기·사례·일반 글. 프로젝트 목록으로 이미 보이는 소개/회고 글은 뺀다.
 const posts = (await getFeedPosts()).slice(0, 12);
-const featuredProjects = projects.filter((project) => project.projectType !== 'toy');
+const featuredProjects = projectGroups.filter((group) => group.id !== 'toy').flatMap((group) => group.projects);
 
-const projectHref = (project: (typeof projects)[number]) =>
+const projectHref = (project: Project) =>
   project.story
     ? `${base}${project.hub ?? project.story}`
     : (Array.isArray(project.website) ? project.website[0]?.url : project.website) ||
@@ -39,7 +39,7 @@ const projectHref = (project: (typeof projects)[number]) =>
       {featuredProjects.map((project) => (
         <li class="py-3">
           <a href={projectHref(project)} class="post-row-title">{project.title}</a>
-          <p class="post-row-desc" style="-webkit-line-clamp: 2">{projectTypeLabels[project.projectType]} &middot; {project.description}</p>
+          <p class="post-row-desc" style="-webkit-line-clamp: 2">{projectGroupLabel(project)} &middot; {project.description}</p>
         </li>
       ))}
     </ul>

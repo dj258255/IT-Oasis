@@ -28,7 +28,7 @@ tags:
 3. 쪼갠 작업 한 덩어리(묶음)는 같은 코딩 에이전트가 같은 창에서 끝까지 맡습니다.
 4. 코더가 끝났다고 알린 것과 결과가 맞는 것은 서로 다른 방법으로 확인합니다.
 5. 꼭 지켜져야 하는 조건은 프롬프트에서 빼내 스크립트의 실행 조건으로 둡니다.
-6. 어디에 쓰면 이득인지는 [b-studio](https://github.com/dj258255/b-studio)에서 쟀습니다. 작은 일은 모델 하나에 바로 맡기는 쪽이 쌌고 싼 코더를 섞으면 Claude 토큰이 단독의 23%로 줄었습니다.
+6. 어디에 쓰면 이득인지는 [b-studio](https://github.com/ai-workkit/jangseung)(지금 이름은 장승)에서 쟀습니다. 작은 일은 모델 하나에 바로 맡기는 쪽이 쌌고 싼 코더를 섞으면 Claude 토큰이 단독의 23%로 줄었습니다.
 
 ## 지금 쓰는 흐름
 
@@ -123,7 +123,7 @@ tags:
 
 ## 6. 어디에 쓰면 이득인지 b-studio에서 쟀습니다
 
-여기까지는 터미널 창 몇 개와 스크립트로 굴리는 방식입니다. 같은 규칙을 플랫폼이 강제하게 옮긴 것이 제가 만들고 있는 [b-studio](https://github.com/dj258255/b-studio)입니다. b-studio는 에이전트의 완료 선언을 믿지 않는 멀티에이전트 개발 런타임입니다.
+여기까지는 터미널 창 몇 개와 스크립트로 굴리는 방식입니다. 같은 규칙을 플랫폼이 강제하게 옮긴 것이 제가 만들고 있는 [b-studio](https://github.com/ai-workkit/jangseung)입니다. b-studio는 에이전트의 완료 선언을 믿지 않는 멀티에이전트 개발 런타임입니다.
 
 | 손으로 하던 것 | b-studio에서 |
 |---|---|
@@ -173,7 +173,7 @@ b-studio가 그냥 Claude Code보다 토큰을 두 배 쓰길래 호출 단위�
 
 b-studio의 기록입니다.
 
-- [b-studio 저장소](https://github.com/dj258255/b-studio)와 [실험 기록 E1~E13](https://github.com/dj258255/b-studio/blob/main/docs/experiments/README.md). 위 수치는 E1, E2, E6, E7, E8, E9, E12, E13에서 가져왔습니다
+- [b-studio 저장소](https://github.com/ai-workkit/jangseung)와 [실험 기록 E1~E13](https://github.com/ai-workkit/jangseung/blob/main/docs/experiments/README.md). 위 수치는 E1, E2, E6, E7, E8, E9, E12, E13에서 가져왔습니다
 - [b-studio 소개 글](/blog/project/b-studio/b-studio-0-intro)
 - 요구사항을 테스트로 건넬 때를 잰 실험은 [AI 코딩에서 단위 테스트가 맡는 세 가지 일](/blog/ai/verification/unit-tests-in-ai-coding)에 따로 적었습니다
 

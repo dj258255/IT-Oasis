@@ -1,5 +1,5 @@
 {
-  "title": "kernel-hobby — C/RISC-V 토이 커널",
+  "title": "kernel-hobby: C와 RISC-V로 만든 토이 커널",
   "description": "C와 RISC-V로 프로세스·가상 메모리·파일 시스템·멀티코어·TCP를 직접 구현한 학습용 운영체제입니다.",
   "image": "/uploads/hobby/kernel-hobby-c/cover.svg",
   "tags": [

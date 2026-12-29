@@ -1,5 +1,5 @@
 {
-  "title": "java-hobby — C로 만드는 토이 JVM",
+  "title": "java-hobby: C로 만드는 토이 JVM",
   "description": "Java가 바이트코드를 실행하는 원리를 C로 재현한 자작 JVM — .class 파서·바이트코드 인터프리터·vtable 객체 모델·mark-sweep GC에 핫스팟 JIT까지, OpenJDK 구조를 따라 바닥부터.",
   "image": "/uploads/hobby/java-hobby/cover.svg",
   "tags": [

@@ -18,7 +18,7 @@ tags:
   - b-studio
 ---
 
-AI에게 코딩을 맡길 때 단위 테스트는 세 자리에서 일합니다. 생성한 코드를 검수하고 기존 코드를 고칠 때 안전망이 되고 요구사항을 전달합니다. 메이퇀(美团) 기술 블로그의 글 한 편이 이 셋을 전략 세 가지로 묶어 사례와 함께 정리했습니다. 그중 세 번째에서 테스트를 건넬 때 드는 비용과 건넨 테스트가 틀렸을 때 에이전트가 하는 일을 쟀습니다. 제가 만들고 있는 멀티에이전트 개발 런타임 [b-studio](https://github.com/dj258255/b-studio)에서 에이전트를 36회 실행했습니다.
+AI에게 코딩을 맡길 때 단위 테스트는 세 자리에서 일합니다. 생성한 코드를 검수하고 기존 코드를 고칠 때 안전망이 되고 요구사항을 전달합니다. 메이퇀(美团) 기술 블로그의 글 한 편이 이 셋을 전략 세 가지로 묶어 사례와 함께 정리했습니다. 그중 세 번째에서 테스트를 건넬 때 드는 비용과 건넨 테스트가 틀렸을 때 에이전트가 하는 일을 쟀습니다. 제가 만들고 있는 멀티에이전트 개발 런타임 [b-studio](https://github.com/ai-workkit/jangseung)(지금 이름은 장승)에서 에이전트를 36회 실행했습니다.
 
 먼저 결론입니다.
 
@@ -145,7 +145,7 @@ assertEquals(new BigDecimal("95.00"), result.getFinalAmount()); // 100*0.9 + 0 -
 
 기대값은 건네기 전에 검산합니다. 메이퇀 예제의 95와 85는 식을 한 번 계산하면 보입니다. 테스트가 명세가 되면 그 기대값이 요구사항이 됩니다.
 
-작업 보고에서는 요청과 다르게 구현했다는 대목부터 찾아 읽습니다. 18회 모두 어긋남이 보고에 적혀 있었습니다. 말머리는 "확인 필요", "참고", "주의할 점"처럼 실행마다 달랐고 말머리가 없는 보고도 있어서 말머리 하나로 찾으면 놓칩니다. b-studio에서는 보고에 적힌 어긋남을 판정에 올리는 방법을 [이슈](https://github.com/dj258255/b-studio/issues/666)로 열어 두었습니다. 작업을 나눠 돌릴 때는 에이전트에게 질문 도구를 주지 않습니다. 그래서 에이전트는 멈춰서 묻지 못하고 한쪽을 골라 진행합니다.
+작업 보고에서는 요청과 다르게 구현했다는 대목부터 찾아 읽습니다. 18회 모두 어긋남이 보고에 적혀 있었습니다. 말머리는 "확인 필요", "참고", "주의할 점"처럼 실행마다 달랐고 말머리가 없는 보고도 있어서 말머리 하나로 찾으면 놓칩니다. b-studio에서는 보고에 적힌 어긋남을 판정에 올리는 방법을 [이슈](https://github.com/ai-workkit/jangseung/issues/666)로 열어 두었습니다. 작업을 나눠 돌릴 때는 에이전트에게 질문 도구를 주지 않습니다. 그래서 에이전트는 멈춰서 묻지 못하고 한쪽을 골라 진행합니다.
 
 보호 경로는 그대로 둡니다. 이번에는 차이가 없었지만 값 하나만 다른 작은 과제였습니다. 구현이 어려워서 테스트를 약하게 만들고 싶어지는 상황은 재지 않았습니다. [프롬프트는 행동을 요청하고 코드는 경계를 강제한다](/blog/ai/workflow/ai-coding-how-i-work)는 기준은 유지합니다.
 
@@ -158,5 +158,5 @@ assertEquals(new BigDecimal("95.00"), result.getFinalAmount()); // 100*0.9 + 0 -
 ## 참고
 
 - 메이퇀 기술 블로그: [AI Coding与单元测试的协同进化：从验证到驱动](https://tech.meituan.com/2025/12/05/AI-Coding-Unit-Testing.html) (2025-12-05)
-- 실험 기록: [b-studio 실험 E15](https://github.com/dj258255/b-studio/blob/main/docs/experiments/2026-10-11-e15-test-handoff.md), [실행 전에 적은 가설](https://github.com/dj258255/b-studio/issues/651)
+- 실험 기록: [b-studio 실험 E15](https://github.com/ai-workkit/jangseung/blob/main/docs/experiments/2026-10-11-e15-test-handoff.md), [실행 전에 적은 가설](https://github.com/ai-workkit/jangseung/issues/651)
 - 함께 읽을 글: [AI 코딩, 저는 이렇게 개발하고 있습니다](/blog/ai/workflow/ai-coding-how-i-work), [AI가 짜준 코드를 어디까지 기계한테 검증시킬 수 있을까?](/blog/ai/ai-guardrails-before-codegen)
