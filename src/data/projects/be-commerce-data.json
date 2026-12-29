@@ -1,0 +1,18 @@
+{
+  "title": "BE-commerce 데이터 적재 실험",
+  "description": "결제 데이터를 CDC와 Kafka, Flink로 Iceberg에 옮기면서 생기는 문제를 재현하고 측정한 실험입니다. 지금은 보관 상태입니다.",
+  "image": "",
+  "tags": [
+    "CDC",
+    "Kafka",
+    "Flink",
+    "Iceberg"
+  ],
+  "category": "study",
+  "date": "2026-11-27",
+  "github": "https://github.com/dj258255/be-commerce-data",
+  "website": "",
+  "story": "",
+  "org": "be-commerce",
+  "order": 2
+}

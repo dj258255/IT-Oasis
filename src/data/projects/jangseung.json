@@ -1,0 +1,23 @@
+{
+  "title": "장승",
+  "description": "여러 AI 코딩 에이전트에게 일을 나눠 맡기는 터미널 작업대입니다. 에이전트가 끝났다고 하면 서비스를 다시 띄워 API와 화면, 테스트를 확인하고 통과한 변경만 남깁니다. 처음 이름은 b-studio였습니다.",
+  "image": "/uploads/project/b-studio/policy-proxy.png",
+  "tags": [
+    "TypeScript",
+    "Rust",
+    "Node.js",
+    "Docker",
+    "Kubernetes",
+    "gVisor",
+    "PostgreSQL",
+    "Agent",
+    "Sandbox"
+  ],
+  "category": "personal",
+  "date": "2026-09-10",
+  "github": "https://github.com/ai-workkit/jangseung",
+  "website": "",
+  "story": "/blog/project/b-studio/b-studio-0-intro",
+  "order": 1,
+  "org": "ai-workkit"
+}

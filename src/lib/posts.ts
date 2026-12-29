@@ -44,8 +44,8 @@ export function buildProjectLookup(posts: BlogPost[]): Map<string, PostProject> 
     const story = byId.get(storyId);
     if (!story) continue;
     lookup.set(story.data.category, {
-      // 카드 제목의 부제("이름 — 설명")는 떼고 이름만 쓴다
-      title: project.title.split(' — ')[0],
+      // 카드 제목의 부제("이름: 설명")는 떼고 이름만 쓴다
+      title: project.title.split(': ')[0],
       href: project.hub || project.story,
       storyId,
     });

@@ -1,0 +1,18 @@
+{
+  "title": "깨비",
+  "description": "한글 입력이 깨지지 않고 AI 코딩 CLI의 상태를 탭에서 보여 주는 터미널입니다. macOS가 중심이고 리눅스와 윈도우용도 있습니다.",
+  "image": "",
+  "tags": [
+    "Rust",
+    "Terminal",
+    "macOS",
+    "한글 입력"
+  ],
+  "category": "personal",
+  "date": "2026-11-05",
+  "github": "https://github.com/ai-workkit/kkaebi",
+  "website": "",
+  "story": "",
+  "org": "ai-workkit",
+  "order": 2
+}

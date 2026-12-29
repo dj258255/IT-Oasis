@@ -6,13 +6,12 @@
     "Astro",
     "TypeScript",
     "TailwindCSS",
-    "View Transitions",
-    "i18n"
+    "View Transitions"
   ],
   "category": "personal",
   "date": "2026-02-16",
   "github": "https://github.com/dj258255/IT-Oasis",
-  "website": "https://studywithtymee.com",
+  "website": "https://dj258255.github.io/IT-Oasis/",
   "story": "/blog/project/it-oasis/it-oasis-blog-intro",
   "order": 8
 }

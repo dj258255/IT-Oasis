@@ -1,6 +1,6 @@
 ---
 coverImage: /uploads/covers/ai-generated/project/b-studio/b-studio-0-intro.jpg
-title: 'b-studio: 사내 도구를 만들고 바로 실행해 보는 AI 앱 빌더'
+title: '장승(옛 b-studio): 사내 도구를 만들고 바로 실행해 보는 AI 앱 빌더'
 slug: project/b-studio/b-studio-0-intro
 description: 'b-studio는 요청을 말하면 코딩 에이전트가 프론트엔드와 백엔드 코드를 쓰고, 그 코드를 격리된 샌드박스에서 실제 서버로 띄워 검증까지 하는 AI 앱 빌더다. 에이전트가 만든 코드를 어떻게 믿게 했는지와 직접 실행하는 방법을 다룬다.'
 date: 2026-09-10
@@ -21,6 +21,8 @@ series: "b-studio"
 seriesOrder: 0
 ---
 
+> 2026년 12월에 덧붙입니다. b-studio의 지금 이름은 장승이고, 저장소는 [ai-workkit/jangseung](https://github.com/ai-workkit/jangseung)으로 옮겼습니다. 이 글은 2026년 9월의 모습입니다. 그 뒤 웹 화면은 없애고 터미널 작업대로 바꿨으며 라이선스는 MIT로 정했습니다. 지금 설치하고 쓰는 방법은 저장소의 README에 있습니다.
+
 b-studio는 **사내 도구를 만드는 AI 앱 빌더**입니다. "주문 목록에 상태 필터를 추가해 줘"처럼 요청을 말하면 코딩 에이전트가 코드를 씁니다. 그 코드는 격리된 샌드박스에서 실제 개발 서버로 실행됩니다. 검증을 통과한 변경만 남습니다.
 
 ![데모 모드 화면. 검증 게이트가 컴파일 오류를 돌려보낸 뒤 에이전트가 고친 주문 화면이 미리보기에 뜬 모습](/uploads/project/b-studio/gate-retry.png)
@@ -33,7 +35,7 @@ b-studio는 **사내 도구를 만드는 AI 앱 빌더**입니다. "주문 목�
 | 기간 | 2026.09 ~ 진행 중 (개인 프로젝트) |
 | 기술 | TypeScript, Next.js, Node.js, Docker, Kubernetes, gVisor, PostgreSQL |
 | 만들 수 있는 스택 | Next.js 화면, Spring Boot·FastAPI 백엔드, PostgreSQL |
-| 코드 | [github.com/dj258255/b-studio](https://github.com/dj258255/b-studio) |
+| 코드 | [github.com/ai-workkit/jangseung](https://github.com/ai-workkit/jangseung) |
 
 ## 왜 만들었나
 
@@ -131,7 +133,7 @@ b-studio는 이 조건들을 플랫폼이 자동으로 적용하게 만드는 �
 
 이슈와 PR로 남긴 정도는 시기마다 달랐습니다. 09-10부터 09-12까지는 PR 38개가 병합돼 커밋과 PR이 거의 1대1로 붙었습니다. 09-13 이후 멀티 모델 라우터, Agent Fleet, 워크플로 강제, 작업 분해 같은 굵직한 기능은 PR 없이 main에 바로 커밋했습니다. 지금 진행 중인 화면 문법 정리 작업만 이슈 #39와 PR #40으로 다시 남아 있고 아직 병합 전입니다.
 
-설계 판단은 [decisions.md](https://github.com/dj258255/b-studio/blob/main/docs/decisions.md)에 ADR 51개로 적었습니다. 샌드박스 제공자를 추상화한 이유(ADR-006), 완료를 플랫폼이 판정하게 한 이유(ADR-010), 워크플로 단계를 게이트가 직접 실행해야 통과로 인정한 이유(ADR-049)처럼 판단마다 근거를 남겼습니다. 기존 ADR은 지우지 않고 판단이 바뀌면 새 ADR에서 대체 관계를 밝히는 규칙을 CONTRIBUTING.md에 정해 뒀습니다.
+설계 판단은 [decisions.md](https://github.com/ai-workkit/jangseung/blob/main/docs/decisions.md)에 ADR 51개로 적었습니다. 샌드박스 제공자를 추상화한 이유(ADR-006), 완료를 플랫폼이 판정하게 한 이유(ADR-010), 워크플로 단계를 게이트가 직접 실행해야 통과로 인정한 이유(ADR-049)처럼 판단마다 근거를 남겼습니다. 기존 ADR은 지우지 않고 판단이 바뀌면 새 ADR에서 대체 관계를 밝히는 규칙을 CONTRIBUTING.md에 정해 뒀습니다.
 
 예상 작업 시간이나 마감을 미리 적어 두고 실제와 비교하는 기록은 남기지 않았습니다. 위 단계 구분은 커밋 기록을 나중에 묶어 다시 구성한 것입니다. 진행하면서 미리 세운 계획은 아니었습니다.
 
@@ -163,8 +165,8 @@ b-studio는 이 조건들을 플랫폼이 자동으로 적용하게 만드는 �
 Node.js 22 이상, pnpm, Docker Desktop이나 Colima가 필요합니다.
 
 ```bash
-git clone https://github.com/dj258255/b-studio.git
-cd b-studio
+git clone https://github.com/ai-workkit/jangseung.git
+cd jangseung
 corepack enable
 pnpm install
 pnpm studio up examples/orders
@@ -181,6 +183,6 @@ pnpm studio:demo
 
 ## 더 보기
 
-- 코드와 문서: [GitHub 저장소](https://github.com/dj258255/b-studio)
-- 설계 결정 기록: [decisions.md](https://github.com/dj258255/b-studio/blob/main/docs/decisions.md)
-- 검증 기록과 한계: [verification.md](https://github.com/dj258255/b-studio/blob/main/docs/verification.md)
+- 코드와 문서: [GitHub 저장소](https://github.com/ai-workkit/jangseung)
+- 설계 결정 기록: [decisions.md](https://github.com/ai-workkit/jangseung/blob/main/docs/decisions.md)
+- 검증 기록과 한계: [verification.md](https://github.com/ai-workkit/jangseung/blob/main/docs/verification.md)
