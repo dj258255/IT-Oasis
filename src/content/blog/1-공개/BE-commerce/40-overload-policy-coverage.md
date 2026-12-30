@@ -99,5 +99,5 @@ p95는 부하가 두 배, 네 배가 되어도 거의 같았습니다. 지연을
 
 ## 참고
 
-- [ADR-037: 과부하에서 무엇을 포기하는가](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-037-overload-admission-policy.md)
-- [E3 과부하 degradation 리포트](https://github.com/dj258255/BE-commerce/tree/main/personalization/docs/runs)
+- [ADR-037: 과부하에서 무엇을 포기하는가](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-037-overload-admission-policy.md)
+- [E3 과부하 degradation 리포트](https://github.com/beomsu-commerce/personalization/tree/main/personalization/docs/runs)

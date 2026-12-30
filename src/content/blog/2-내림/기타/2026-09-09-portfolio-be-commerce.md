@@ -94,12 +94,12 @@ AI 적용 범위: LLM 은 장애 로그 원인 분석과 고객 상담 초안, �
 
 검증 방법: 실패가 생길 지점을 먼저 정리하고, 실제 장애·지연·외부 입력으로 재현한 뒤 수정했다. 수정 전후 결과와 **검증 범위를 수치로 기록했다.**
 
-- 기간 · 참여: 2026.03 ~ 2026.08 · 개인 프로젝트(설계·구현·검증) · [GitHub 저장소](https://github.com/dj258255/BE-commerce)
+- 기간 · 참여: 2026.03 ~ 2026.08 · 개인 프로젝트(설계·구현·검증) · [GitHub 저장소](https://github.com/beomsu-commerce/backend)
 - **스택**
     - **개발 기술**: Java 21 · Spring Boot 3.4 · Spring Modulith(이벤트 발행 레지스트리 = 트랜잭셔널 아웃박스) · Spring Security(JWT) · MySQL 8.4(JPA·Flyway) · Redis · Resilience4j
     - **테스트·실행·모니터링 도구**: JUnit 5 · Testcontainers · k6 · Toxiproxy · Docker · GitHub Actions CI · Prometheus/Grafana
 - **설계 문서**
-    - [ERD 설계](https://github.com/dj258255/BE-commerce/blob/main/docs/09-ERD-%EC%84%A4%EA%B3%84.md)(테이블마다 왜 그렇게 잡았는지) · [API 스펙](https://github.com/dj258255/BE-commerce/blob/main/docs/10-API-%EC%8A%A4%ED%8E%99.md)(같은 키로 재요청했을 때의 처리 규칙과 에러 코드 체계)
+    - [ERD 설계](https://github.com/beomsu-commerce/backend/blob/main/docs/09-ERD-%EC%84%A4%EA%B3%84.md)(테이블마다 왜 그렇게 잡았는지) · [API 스펙](https://github.com/beomsu-commerce/backend/blob/main/docs/10-API-%EC%8A%A4%ED%8E%99.md)(같은 키로 재요청했을 때의 처리 규칙과 에러 코드 체계)
 - **결제 연동 범위**
     - 결제 연동에는 가맹점이 PG에 붙는 자리와 PG가 원천 카드사에 붙는 자리가 있다. 이 프로젝트는 앞쪽이라 REST와 웹훅으로 이야기한다. **고객의 전체 카드번호는 직접 입력받지 않고**, PG가 발급한 결제 식별값 `paymentKey` 로 승인·조회·취소를 요청한다
 - **측정 환경**

@@ -114,5 +114,5 @@ BE-commerce의 홈 추천은 사용자의 최근 활동(본 상품, 담은 상�
 
 ## 참고
 
-- [ADR-035: 컨텍스트 병합을 순서에 관대하게 만든다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-035-order-tolerant-context-merge.md)
-- [ADR-036: 창 집계를 목록과 분리한다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-036-context-window-aggregate.md)
+- [ADR-035: 컨텍스트 병합을 순서에 관대하게 만든다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-035-order-tolerant-context-merge.md)
+- [ADR-036: 창 집계를 목록과 분리한다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-036-context-window-aggregate.md)

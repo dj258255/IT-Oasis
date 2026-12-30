@@ -128,5 +128,5 @@ Kafka를 내린 채 결제를 승인해 커밋은 되고 발행은 안 된 상�
 
 ## 참고
 
-- [ADR-024 이관 대조 기준](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-024-settlement-extraction-data-cutover.md), [ADR-025 원장 잔액 합산](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-025-ledger-balance-read-strategy.md), [ADR-029 배포 단위 분리](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-029-deployment-unit-vs-service-boundary.md)
-- [성능 실측 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/README.md)
+- [ADR-024 이관 대조 기준](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-024-settlement-extraction-data-cutover.md), [ADR-025 원장 잔액 합산](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-025-ledger-balance-read-strategy.md), [ADR-029 배포 단위 분리](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-029-deployment-unit-vs-service-boundary.md)
+- [성능 실측 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/README.md)

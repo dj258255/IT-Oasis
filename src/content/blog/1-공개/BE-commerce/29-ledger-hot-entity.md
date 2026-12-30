@@ -72,7 +72,7 @@ Uber는 결제 원장의 hot entity에서 정합성을 유지한 채 serialized 
 
 그렇다고 바로 잔액 스냅샷을 정답으로 삼지는 않았습니다. 스냅샷은 읽기를 줄이는 대가로 원장과 파생값이라는 두 기준을 만들기 때문입니다. hotness가 실제 트래픽에서도 반복되는지 확인한 뒤 재생성 검증을 포함한 별도 결정으로 남겼습니다.
 
-재현 명령과 원장 SUM 측정 결과, 중단 시 정리 규칙은 [hot entity 판단 문서](https://github.com/dj258255/BE-commerce/blob/main/docs/37-%EA%B2%B0%EC%A0%9C-%EC%9B%90%EC%9E%A5%EC%9D%98-hot-entity%EC%99%80-%EC%B2%98%EB%A6%AC%EB%9F%89.md)에 남겼습니다.
+재현 명령과 원장 SUM 측정 결과, 중단 시 정리 규칙은 [hot entity 판단 문서](https://github.com/beomsu-commerce/backend/blob/main/docs/37-%EA%B2%B0%EC%A0%9C-%EC%9B%90%EC%9E%A5%EC%9D%98-hot-entity%EC%99%80-%EC%B2%98%EB%A6%AC%EB%9F%89.md)에 남겼습니다.
 
 ## 정리
 
@@ -84,4 +84,4 @@ Uber는 결제 원장의 hot entity에서 정합성을 유지한 채 serialized 
 
 - [Uber - Zero-Sum by Design: 10 Years of Uber’s Payments Platform](https://www.uber.com/bl/en/blog/ubers-payments-platform/)
 - [Modern Treasury - Enforcing Immutability](https://www.moderntreasury.com/journal/enforcing-immutability-in-your-double-entry-ledger)
-- [Hot Entity 판단 문서](https://github.com/dj258255/BE-commerce/blob/main/docs/37-%EA%B2%B0%EC%A0%9C-%EC%9B%90%EC%9E%A5%EC%9D%98-hot-entity%EC%99%80-%EC%B2%98%EB%A6%AC%EB%9F%89.md)
+- [Hot Entity 판단 문서](https://github.com/beomsu-commerce/backend/blob/main/docs/37-%EA%B2%B0%EC%A0%9C-%EC%9B%90%EC%9E%A5%EC%9D%98-hot-entity%EC%99%80-%EC%B2%98%EB%A6%AC%EB%9F%89.md)

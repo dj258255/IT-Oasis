@@ -91,5 +91,5 @@ tags:
 
 ## 참고
 
-- [ADR-052: 홈 다음 쪽은 커서가 보여 준 것을 들고 다닌다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-052-home-pagination-cursor.md)
-- [홈 페이지네이션 실측](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/home-pagination.md)
+- [ADR-052: 홈 다음 쪽은 커서가 보여 준 것을 들고 다닌다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-052-home-pagination-cursor.md)
+- [홈 페이지네이션 실측](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/home-pagination.md)

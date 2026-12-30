@@ -112,6 +112,6 @@ DB 원자 증가입니다. 조회수 카운터였다면 성능만 보면 됩니�
 
 ## 참고
 
-- [모놀리스 한계 실측: 정산 분리 결정의 근거](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/msa-baseline-experiments.md)
-- [결제 트랜잭션 안의 포인트 적립 경합](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/point-accrual-contention.md)
-- [ADR-029: 실행 단위만 분리하는 것과 저장소까지 분리하는 것](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-029-deployment-unit-vs-service-boundary.md)
+- [모놀리스 한계 실측: 정산 분리 결정의 근거](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/msa-baseline-experiments.md)
+- [결제 트랜잭션 안의 포인트 적립 경합](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/point-accrual-contention.md)
+- [ADR-029: 실행 단위만 분리하는 것과 저장소까지 분리하는 것](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-029-deployment-unit-vs-service-boundary.md)

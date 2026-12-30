@@ -133,6 +133,6 @@ Netflix는 GenPage에서 같은 문제를 다른 자리에서 풉니다. 생성 
 
 ## 참고
 
-- [ADR-048: 학습한 ALS 모델을 넣지 않는다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-048-als-model-not-adopted.md)
-- [ADR-050: 제약은 생성 뒤에 거른다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-050-post-filter-over-constrained-generation.md)
-- [트러블슈팅 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/TROUBLESHOOTING-LOG.md)
+- [ADR-048: 학습한 ALS 모델을 넣지 않는다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-048-als-model-not-adopted.md)
+- [ADR-050: 제약은 생성 뒤에 거른다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-050-post-filter-over-constrained-generation.md)
+- [트러블슈팅 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/TROUBLESHOOTING-LOG.md)

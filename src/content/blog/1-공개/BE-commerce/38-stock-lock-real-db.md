@@ -86,5 +86,5 @@ BE-commerce에서 재고 20개에 스레드 30개가 동시에 차감하는 실�
 
 ## 참고
 
-- [ADR-004: 재고 차감은 조건부 UPDATE 전략을 쓴다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-004-stock-deduction-locking.md)
-- [성능 실측 기록 1절: 재고 차감 락 3종 비교](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/README.md)
+- [ADR-004: 재고 차감은 조건부 UPDATE 전략을 쓴다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-004-stock-deduction-locking.md)
+- [성능 실측 기록 1절: 재고 차감 락 3종 비교](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/README.md)

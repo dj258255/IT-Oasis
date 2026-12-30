@@ -161,4 +161,4 @@ GenPage만 고르게 하면 검증에서 0.0338로 크게 졌습니다. 규칙�
 - 서빙과 앱 경로에 붙였을 때 지연은 지금 방식보다 짧았고 대체 경로는 모두 동작했습니다
 - 2,500명씩 나눈 가상 A/B는 검정력이 없어 판정하지 못했습니다. 같은 사용자 68,984명에게 두 방식을 다 보여 주는 짝 설계로 재자 구간이 16분의 1로 줄며 이겼습니다. 앱이 실제로 보여 주는 구성으로 재도 이겨서 기본값을 결합 방식으로 켰습니다
 
-근거 문서: 저장소의 `personalization/docs/genpage-v2/STATUS.md`(D2 ~ D5), `T1-TAOBAO.md` · `T2-TAOBAO-FEATURES.md`, `BACKEND.md`(S1 ~ S4), `docs/adr/ADR-079-genpage-hybrid-default-on.md`(기본값 결정), `ADR-068-genpage-v2-not-default.md`(그 전까지 기본값을 껐던 근거).
+근거 문서: 개인화 저장소의 `personalization/docs/genpage-v2/STATUS.md`(D2 ~ D5), `T1-TAOBAO.md` · `T2-TAOBAO-FEATURES.md`, `BACKEND.md`(S1 ~ S4), `docs/adr/ADR-079-genpage-hybrid-default-on.md`(기본값 결정), `ADR-068-genpage-v2-not-default.md`(그 전까지 기본값을 껐던 근거).

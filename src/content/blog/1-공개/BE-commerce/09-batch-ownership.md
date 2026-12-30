@@ -111,4 +111,4 @@ API 인스턴스 2개(8080·8082)와 워커 1개(8081)를 띄운 결과입니다
 
 ## 참고
 
-- [ADR-029 배치 실행 단위와 배포 단위 분리](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-029-batch-deploy-unit.md): 배포 결합과 중복 집계 실측.
+- [ADR-029 배치 실행 단위와 배포 단위 분리](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-029-deployment-unit-vs-service-boundary.md): 배포 결합과 중복 집계 실측.

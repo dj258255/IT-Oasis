@@ -111,5 +111,5 @@ MySQL에도 FULLTEXT 인덱스가 있고 자연어 모드에서 관련도 점수
 
 ## 참고
 
-- [ADR-044: 검색 엔진을 지금 도입하지 않는다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-044-no-search-engine-yet.md)
-- [검색 엔진 비교: 지금 도입할 조건인가](https://github.com/dj258255/BE-commerce/blob/main/docs/31-%EA%B2%80%EC%83%89-%EC%97%94%EC%A7%84-%EB%B9%84%EA%B5%90.md)
+- [ADR-044: 검색 엔진을 지금 도입하지 않는다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-044-no-search-engine-yet.md)
+- [검색 엔진 비교: 지금 도입할 조건인가](https://github.com/beomsu-commerce/backend/blob/main/docs/31-%EA%B2%80%EC%83%89-%EC%97%94%EC%A7%84-%EB%B9%84%EA%B5%90.md)

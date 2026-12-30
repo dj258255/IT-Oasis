@@ -109,6 +109,6 @@ PG 지연 5초, 읽기 타임아웃 2초로 45초 동안 결제 부하를 줘서
 
 ## 참고
 
-- [성능 실측 기록 14.5절: 미확정은 언제 풀리는가](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/README.md)
-- [알림 규칙](https://github.com/dj258255/BE-commerce/blob/main/monitoring/alert-rules.yml)
-- [트러블슈팅 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/TROUBLESHOOTING-LOG.md)
+- [성능 실측 기록 14.5절: 미확정은 언제 풀리는가](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/README.md)
+- [알림 규칙](https://github.com/beomsu-commerce/backend/blob/main/monitoring/alert-rules.yml)
+- [트러블슈팅 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/TROUBLESHOOTING-LOG.md)

@@ -101,4 +101,4 @@ API 믹스는 앱의 실제 엔드포인트와 부하 스크립트가 나눠 둔
 
 - 저장소의 `docs/40-capacity-model.md`: 수요 유도 · 대조 · 법칙 검증 · 확장 예측과 보정
 - 저장소의 `docs/41-capacity-cost-and-milestones.md`: 단가 출처 · 월 비용 · 마일스톤
-- 실측 원자료 `personalization/docs/runs/20261005-c2-usl/`
+- 실측 원자료 [personalization/docs/runs/20261005-c2-usl](https://github.com/beomsu-commerce/personalization/tree/main/personalization/docs/runs/20261005-c2-usl)

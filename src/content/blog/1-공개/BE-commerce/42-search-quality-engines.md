@@ -136,5 +136,5 @@ ES·OpenSearch를 쓰면 검색 서버 하나만 느는 것으로 끝나지 않�
 
 ## 참고
 
-- [ADR-051: 검색은 앱 안 Lucene 으로 한다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-051-search-engine-by-quality.md)
-- [검색 품질 실측 리포트](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/search-quality.md)
+- [ADR-051: 검색은 앱 안 Lucene 으로 한다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-051-search-engine-by-quality.md)
+- [검색 품질 실측 리포트](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/search-quality.md)

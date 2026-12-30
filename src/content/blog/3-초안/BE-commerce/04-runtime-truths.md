@@ -536,7 +536,7 @@ return n
 
 ---
 
-*전체 코드는 [Spring Modulith 기반 결제 시스템](https://github.com/dj258255/BE-commerce)에 있고 웹훅 fail-fast·블랙리스트 재적재·Redis velocity를 실기동으로 검증했습니다.*
+*전체 코드는 [Spring Modulith 기반 결제 시스템](https://github.com/beomsu-commerce/backend)에 있고 웹훅 fail-fast·블랙리스트 재적재·Redis velocity를 실기동으로 검증했습니다.*
 
 ---
 
