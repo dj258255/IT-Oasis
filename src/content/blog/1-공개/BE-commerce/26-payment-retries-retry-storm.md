@@ -77,4 +77,4 @@ Uber는 장애의 원인 서비스와 전달만 한 서비스를 구분하는 er
 
 - [Uber - How Uber Protects Against Retry Storms](https://www.uber.com/us/en/blog/protecting-against-retry-storms/)
 - [Stripe - Idempotency](https://stripe.com/blog/idempotency)
-- [retry storm 실험 설계](https://github.com/dj258255/BE-commerce/blob/main/docs/34-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EC%8B%9C%EB%8F%84%EC%99%80-retry-storm-%EC%8B%A4%ED%97%98.md)
+- [retry storm 실험 설계](https://github.com/beomsu-commerce/backend/blob/main/docs/34-%EA%B2%B0%EC%A0%9C-%EC%9E%AC%EC%8B%9C%EB%8F%84%EC%99%80-retry-storm-%EC%8B%A4%ED%97%98.md)

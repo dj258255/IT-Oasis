@@ -94,5 +94,5 @@ Modern Treasury와 비교하면 BE-commerce는 잠정 대사의 앞 절반만 �
 
 - [Modern Treasury - Tentative Reconciliation](https://www.moderntreasury.com/journal/tentative-reconciliation)
 - [Adyen - Payout Reconciliation](https://docs.adyen.com/platforms/payout-reconciliation)
-- [대사의 pending과 posted 경계 문서](https://github.com/dj258255/BE-commerce/blob/main/docs/35-%EB%8C%80%EC%82%AC%EC%9D%98-pending%EA%B3%BC-posted-%EA%B2%BD%EA%B3%84.md)
-- [지급 대사 엔진과 외부 reference](https://github.com/dj258255/BE-commerce/blob/main/docs/38-%EC%A7%80%EA%B8%89-%EB%8C%80%EC%82%AC-%EC%97%94%EC%A7%84%EA%B3%BC-%EC%99%B8%EB%B6%80-reference.md)
+- [대사의 pending과 posted 경계 문서](https://github.com/beomsu-commerce/backend/blob/main/docs/35-%EB%8C%80%EC%82%AC%EC%9D%98-pending%EA%B3%BC-posted-%EA%B2%BD%EA%B3%84.md)
+- [지급 대사 엔진과 외부 reference](https://github.com/beomsu-commerce/backend/blob/main/docs/38-%EC%A7%80%EA%B8%89-%EB%8C%80%EC%82%AC-%EC%97%94%EC%A7%84%EA%B3%BC-%EC%A7%80%EA%B8%89-%ED%99%95%EC%A0%95.md)

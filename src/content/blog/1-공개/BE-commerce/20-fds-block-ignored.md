@@ -68,6 +68,6 @@ BE-commerce의 판정 엔진은 등급을 통과·추가 인증·검토·차단 
 
 ## 참고
 
-- 판정 지연 실측과 재측정: [docs/17 FDS 지연 예산](https://github.com/dj258255/BE-commerce/blob/main/docs/17-FDS-%EC%A7%80%EC%97%B0%EC%98%88%EC%82%B0-%EC%8B%A4%EC%B8%A1.md)
+- 판정 지연 실측과 재측정: [docs/17 FDS 지연 예산](https://github.com/beomsu-commerce/backend/blob/main/docs/17-FDS-%EC%A7%80%EC%97%B0%EC%98%88%EC%82%B0-%EC%8B%A4%EC%B8%A1.md)
 - [Stripe - How we built it: Stripe Radar](https://stripe.dev/blog/how-we-built-it-stripe-radar)
 - [카카오뱅크 - FDS에 AI 적용하기](https://tech.kakaobank.com/posts/2310-applying-ai-into-fds-system/)

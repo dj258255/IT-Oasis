@@ -6,7 +6,7 @@
  * 빌드 단계에서 실패한다(src/pages/projects/be-commerce.astro).
  */
 
-const REPO = 'https://github.com/dj258255/BE-commerce/blob/main';
+const REPO = 'https://github.com/beomsu-commerce/backend/blob/main';
 
 export interface HubDomain {
   id: string;
@@ -103,7 +103,7 @@ export const hubDomains: HubDomain[] = [
     tagline: '정산 집계와 대사',
     summary: '판매자에게 줄 돈을 계산하고 PG 정산 파일과 내부 기록이 맞는지 확인합니다.',
     modules: ['settlement', 'reconciliation'],
-    doc: { label: '지급 대사 엔진과 외부 reference', url: `${REPO}/docs/38-지급-대사-엔진과-외부-reference.md` },
+    doc: { label: '지급 대사 엔진과 지급 확정', url: `${REPO}/docs/38-지급-대사-엔진과-지급-확정.md` },
     posts: [
       post('ch8-reconciliation-judgement'),
       post('ch9-batch-ownership'),
@@ -123,7 +123,7 @@ export const hubDomains: HubDomain[] = [
     tagline: '행동 로그로 홈 추천',
     summary: '행동 로그로 홈 추천 줄을 짜고 추론이 늦으면 인기 상품으로 물러섭니다.',
     modules: ['personalization', 'recommendation', 'pipeline (Python)'],
-    doc: { label: '개인화 아키텍처', url: `${REPO}/personalization/docs/01-architecture.md` },
+    doc: { label: '개인화 아키텍처', url: 'https://github.com/beomsu-commerce/personalization/blob/main/personalization/docs/01-architecture.md' },
     posts: [
       post('ch33-reco-measured-not-adopted'),
       post('ch35-cdc-default-was-slow'),

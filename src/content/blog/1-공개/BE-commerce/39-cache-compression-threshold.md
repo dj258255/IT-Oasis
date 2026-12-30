@@ -104,7 +104,7 @@ SNAPPY입니다. 코덱 선택 기준은 측정 전에 정해 두었습니다. �
 
 ## 참고
 
-- [ADR-041: 캐시 압축은 1KB부터](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-041-cache-compression-threshold.md)
+- [ADR-041: 캐시 압축은 1KB부터](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-041-cache-compression-threshold.md)
 - [DoorDash: Speeding Up Redis with Compression](https://careersatdoordash.com/blog/speeding-up-redis-with-compression/)
 - [PHP memcached 설정: compression_threshold](https://www.php.net/manual/en/memcached.configuration.php)
-- [#346 실행 jar 안에서 LZ4가 Java 구현으로 도는 문제](https://github.com/dj258255/BE-commerce/issues/346)
+- [#346 실행 jar 안에서 LZ4가 Java 구현으로 도는 문제](https://github.com/beomsu-commerce/backend/issues/346)

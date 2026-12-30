@@ -142,6 +142,6 @@ PG 동시 호출 상한은 기본값 40으로 켜 둡니다. 정상 구간에서
 
 ## 참고
 
-- [성능 실측 기록 14절: 느린 PG 앞에서 마르는 자원](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/README.md)
-- [ADR-022: PG 브라운아웃과 자원 상한](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-022-pg-brownout-resource-limits.md)
-- [트러블슈팅 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/TROUBLESHOOTING-LOG.md)
+- [성능 실측 기록 14절: 느린 PG 앞에서 마르는 자원](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/README.md)
+- [ADR-022: PG 브라운아웃과 자원 상한](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-022-pg-brownout-resource-limits.md)
+- [트러블슈팅 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/TROUBLESHOOTING-LOG.md)

@@ -179,7 +179,7 @@ V1은 다음 주 실제 구매를 맞히는 recall을 약 19배 높였지만 세
 
 ## 참고
 
-- [ADR-053: 작은 GenPage 모델을 기본값으로 켜지 않는다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-053-genpage-mini-not-default.md)
-- [ADR-054: 검증 기간으로 다시 튜닝했고 결론은 그대로다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-054-genpage-validation-tuning.md)
-- [GenPage 최소형 실측 리포트](https://github.com/dj258255/BE-commerce/blob/main/personalization/docs/runs/hm-genpage-report.md)
+- [ADR-053: 작은 GenPage 모델을 기본값으로 켜지 않는다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-053-genpage-mini-not-default.md)
+- [ADR-054: 검증 기간으로 다시 튜닝했고 결론은 그대로다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-054-genpage-validation-tuning.md)
+- [GenPage 최소형 실측 리포트](https://github.com/beomsu-commerce/personalization/blob/main/personalization/docs/runs/hm-genpage-report.md)
 - [Netflix TechBlog: GenPage](https://netflixtechblog.com/genpage-towards-end-to-end-generative-homepage-construction-at-netflix-77146fba8a08)

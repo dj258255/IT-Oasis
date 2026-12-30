@@ -166,8 +166,8 @@ DB 초기화 여부에 따라 같은 조건의 처리량이 초당 75건에서 9
 
 ## 참고
 
-- [성능 실측 기록 7·9·12절](https://github.com/dj258255/BE-commerce/blob/main/docs/performance/README.md)
-- [트러블슈팅 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/TROUBLESHOOTING-LOG.md)
+- [성능 실측 기록 7·9·12절](https://github.com/beomsu-commerce/backend/blob/main/docs/performance/README.md)
+- [트러블슈팅 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/TROUBLESHOOTING-LOG.md)
 - [Google SRE: Handling Overload](https://sre.google/sre-book/handling-overload/)
 - [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/)
 - [Stripe: Scaling your API with rate limiters](https://stripe.com/blog/rate-limiters)

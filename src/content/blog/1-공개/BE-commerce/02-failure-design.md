@@ -156,7 +156,7 @@ public boolean tryDeduct(long productId, int qty) {
 
 ## 참고
 
-- 전체 코드는 [Spring Modulith 기반 결제 시스템](https://github.com/dj258255/BE-commerce)에 있습니다.
+- 전체 코드는 [Spring Modulith 기반 결제 시스템](https://github.com/beomsu-commerce/backend)에 있습니다.
 - 결제 트랜잭션의 예외 상황과 3상태 모델: [카카오페이 기술블로그](https://tech.kakaopay.com/post/msa-transaction/)
 - 멱등 요청 가이드(같은 키에 다른 본문일 때의 처리 포함): [Stripe Idempotent requests](https://stripe.com/docs/api/idempotent_requests), [Adyen API idempotency](https://docs.adyen.com/development-resources/api-idempotency)
 - 멱등키 보관 기간과 헤더 계약: [토스페이먼츠 개발자센터](https://docs.tosspayments.com/guides/using-api/idempotency-key)

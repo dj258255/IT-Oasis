@@ -103,5 +103,5 @@ DB 스키마가 메시지 계약이 됩니다. 컬럼 이름이 곧 메시지 �
 
 ## 참고
 
-- [ADR-047: CDC는 활동 로그에 쓰고 아웃박스 릴레이는 폴링으로 둔다](https://github.com/dj258255/BE-commerce/blob/main/docs/adr/ADR-047-cdc-for-activity-not-outbox.md)
-- [트러블슈팅 기록](https://github.com/dj258255/BE-commerce/blob/main/docs/TROUBLESHOOTING-LOG.md)
+- [ADR-047: CDC는 활동 로그에 쓰고 아웃박스 릴레이는 폴링으로 둔다](https://github.com/beomsu-commerce/backend/blob/main/docs/adr/ADR-047-cdc-for-activity-not-outbox.md)
+- [트러블슈팅 기록](https://github.com/beomsu-commerce/backend/blob/main/docs/TROUBLESHOOTING-LOG.md)

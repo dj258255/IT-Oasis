@@ -151,7 +151,7 @@ H-12  사실:  승인 62,000원 / 금액 불일치, 차액 15,500원   ← 목�
 
 ## 참고
 
-- 12건의 케이스 정의와 프롬프트 전문, 모델별 응답 원문은 [저장소](https://github.com/dj258255/BE-commerce)에 있습니다.
+- 12건의 케이스 정의와 프롬프트 전문, 모델별 응답 원문은 [저장소](https://github.com/beomsu-commerce/backend)에 있습니다.
 - Ramp 거래 재분류 에이전트: [ZenML LLMOps Database](https://www.zenml.io/llmops-database/ai-agent-for-automated-merchant-classification-and-transaction-matching)
 - Modern Treasury 대사에 AI 붙이기: [Modern Treasury Journal](https://www.moderntreasury.com/journal/adding-ai-to-modern-treasury-reconciliation)
 - 토스 Flowise + LLM 에러 분석 자동화: [토스 테크](https://toss.tech/article/flowise-llm-error-analysis-automation)

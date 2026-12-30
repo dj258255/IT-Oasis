@@ -550,7 +550,7 @@ PostgreSQL은 `timestamptz`가 순간이고 `timestamp`가 달력의 시각입�
 
 BE-commerce는 `Instant`, `DATETIME(6)`, UTC 설정 셋을 묶어 쓰고 MySQL 8.4를 씁니다. 2026년 10월 7일 커밋 기준으로 운영 코드에서 `Instant`를 쓰는 파일이 136개이고 `LocalDateTime`을 쓰는 파일은 2개입니다. 스키마 파일에는 `DATETIME(6)`이 89번 나오고 `TIMESTAMP`는 없습니다. 연결 주소에는 `serverTimezone=UTC`, Hibernate에는 `hibernate.jdbc.time_zone: UTC`를 줘서 컬럼에 UTC 시각의 글자가 남게 했습니다. 이 절 첫 표의 셋째 줄(`DATETIME` 컬럼, 연결 설정 `connectionTimeZone=UTC`)에 해당하는 구성입니다.
 
-이 구성에서 한 번 걸린 곳이 드라이버가 돌려주는 타입입니다. 이번 실행에서 `getObject`의 결과는 `DATETIME`이 `LocalDateTime`, `TIMESTAMP`가 `java.sql.Timestamp`였고 `getObject(컬럼, Instant.class)`는 두 컬럼 모두 예외를 던졌습니다. BE-commerce에는 아직 발행하지 못한 이벤트 가운데 가장 오래된 것이 만들어진 뒤 흐른 시간을 내보내는 지표가 있고 이 지표는 `DATETIME` 컬럼의 최솟값을 `Instant.class`로 읽었습니다. 밀린 이벤트가 없으면 최솟값이 `NULL`이라 변환이 일어나지 않아 조회가 성공했고 밀린 이벤트가 있을 때만 변환 예외가 났습니다. 지표는 그때 NaN이 됐고 NaN은 어떤 임계값과 비교해도 참이 되지 않으므로 적체 알림이 울리지 않았습니다. `LocalDateTime`으로 읽어 UTC로 해석하게 고쳤고 경위는 [이슈 #393](https://github.com/dj258255/BE-commerce/issues/393)에 있습니다.
+이 구성에서 한 번 걸린 곳이 드라이버가 돌려주는 타입입니다. 이번 실행에서 `getObject`의 결과는 `DATETIME`이 `LocalDateTime`, `TIMESTAMP`가 `java.sql.Timestamp`였고 `getObject(컬럼, Instant.class)`는 두 컬럼 모두 예외를 던졌습니다. BE-commerce에는 아직 발행하지 못한 이벤트 가운데 가장 오래된 것이 만들어진 뒤 흐른 시간을 내보내는 지표가 있고 이 지표는 `DATETIME` 컬럼의 최솟값을 `Instant.class`로 읽었습니다. 밀린 이벤트가 없으면 최솟값이 `NULL`이라 변환이 일어나지 않아 조회가 성공했고 밀린 이벤트가 있을 때만 변환 예외가 났습니다. 지표는 그때 NaN이 됐고 NaN은 어떤 임계값과 비교해도 참이 되지 않으므로 적체 알림이 울리지 않았습니다. `LocalDateTime`으로 읽어 UTC로 해석하게 고쳤고 경위는 [이슈 #393](https://github.com/beomsu-commerce/backend/issues/393)에 있습니다.
 
 #### MyBatis의 시간 관련 jdbcType, javaType, typeHandler 대응
 
