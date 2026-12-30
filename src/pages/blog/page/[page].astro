@@ -1,0 +1,16 @@
+---
+import StoryList from '../../../components/StoryList.astro';
+import { getPublishedPosts, isCertPost } from '../../../lib/posts';
+import { STORY_PAGE_SIZE } from '../../../lib/storyPages';
+
+// 첫 쪽은 /blog 가 맡으므로 2쪽부터 만든다
+export async function getStaticPaths() {
+  const count = (await getPublishedPosts()).filter((p) => !isCertPost(p)).length;
+  const lastPage = Math.ceil(count / STORY_PAGE_SIZE);
+  return Array.from({ length: Math.max(0, lastPage - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+
+const page = Number(Astro.params.page);
+---
+
+<StoryList page={page} />
