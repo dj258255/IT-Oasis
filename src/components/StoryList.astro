@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from './PostList.astro';
+import { base } from '../lib/config';
+import { getPublishedPosts, isCertPost } from '../lib/posts';
+import { STORY_PAGE_SIZE, storyPageHref } from '../lib/storyPages';
+import { TOPICS } from '../data/topics';
+
+interface Props {
+  /** 1부터 세는 쪽 번호 */
+  page: number;
+}
+
+const { page } = Astro.props;
+
+// 모든 글을 최신순으로 나눠 보인다. 자격증 공부 글은 이 목록에서 빼고 주제 목록(자격증 공부)에서만 보인다.
+const posts = await getPublishedPosts();
+const latest = posts.filter((p) => !isCertPost(p));
+const lastPage = Math.max(1, Math.ceil(latest.length / STORY_PAGE_SIZE));
+const shown = latest.slice((page - 1) * STORY_PAGE_SIZE, page * STORY_PAGE_SIZE);
+const pages = Array.from({ length: lastPage }, (_, i) => i + 1);
+
+const topicOptions = TOPICS.map((t) => ({
+  id: t.id as string,
+  name: t.name,
+  count: posts.filter((p) => (p.data.topics as string[]).includes(t.id)).length,
+})).filter((o) => o.count > 0);
+---
+
+<BaseLayout title={page === 1 ? '스토리 — IT Oasis' : `스토리 ${page}쪽 — IT Oasis`}>
+  <h1 class="text-[28px] sm:text-[32px] font-bold leading-[1.3] tracking-[-0.02em]">스토리</h1>
+  <p class="mt-2 text-[14.5px] text-gray-500 dark:text-gray-400">{latest.length}편{lastPage > 1 && ` · ${lastPage}쪽 중 ${page}쪽`}</p>
+
+  <nav class="text-links mt-5" aria-label="주제 고르기">
+    <a href={`${base}/blog`} class="is-active" aria-current={page === 1 ? 'page' : undefined}>전체</a>
+    {topicOptions.map((o) => <a href={`${base}/topics/${o.id}`}>{o.name} {o.count}</a>)}
+  </nav>
+
+  <PostList posts={shown} />
+
+  {lastPage > 1 && (
+    <nav class="text-links story-pages" aria-label="쪽 이동">
+      {page > 1 && <a href={storyPageHref(page - 1)} rel="prev">이전</a>}
+      {pages.map((n) => (
+        <a href={storyPageHref(n)} class:list={[{ 'is-active': n === page }]} aria-label={`${n}쪽`} aria-current={n === page ? 'page' : undefined}>{n}</a>
+      ))}
+      {page < lastPage && <a href={storyPageHref(page + 1)} rel="next">다음</a>}
+    </nav>
+  )}
+</BaseLayout>
+
+<style>
+  .story-pages {
+    justify-content: center;
+    gap: 0.25rem;
+    margin-top: 2.5rem;
+  }
+  /* 손가락으로 누를 수 있는 크기를 남긴다 */
+  .story-pages a {
+    min-width: 2.25rem;
+    padding: 0.4rem 0.5rem;
+    text-align: center;
+  }
+</style>
